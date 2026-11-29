@@ -655,11 +655,13 @@ items:
     trade: Framing / carpentry
     status: Open
     description: >
-      Basement stair treads are cracked and splintered.
+      Basement stair treads are cracked and splintered. Close-up photos show long
+      splits running along the length of the boards, with splinters lifting from
+      the surface.
     correction: >
       Replace the damaged treads and confirm the stairs are sound.
     contract_ref: ""
-    photos: [SR-30-a.jpg]
+    photos: [SR-30-a.jpg, SR-30-b.jpg, SR-30-c.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
 
