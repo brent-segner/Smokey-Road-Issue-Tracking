@@ -1051,3 +1051,25 @@ items:
     photos: [SR-49-a.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+
+  - id: SR-50
+    title: "Shower bases: no waterproof sealant where they meet the flooring and baseboard"
+    area: "Whole House"
+    type: Incomplete
+    contract: Schumacher
+    trade: Plumbing / flooring / trim
+    status: Open
+    description: >
+      No waterproof sealant has been applied where the shower bases meet the
+      flooring and baseboard. There are open gaps between the edge of the shower
+      base and the wood-look flooring and baseboard, so water running off the
+      shower can get under the flooring and into the wall and subfloor.
+    correction: >
+      Clean the joints and apply a continuous bead of waterproof sealant along
+      every edge where a shower base meets the flooring, baseboard, or wall. Check
+      the flooring and baseboard near each shower for any water damage before
+      sealing.
+    contract_ref: "p. 14: 4 ft shower stall (2 included)"
+    photos: [SR-50-a.jpg, SR-50-b.jpg, SR-50-c.jpg]
+    history:
+      - { date: "2026-11-29", note: "Added to report" }
