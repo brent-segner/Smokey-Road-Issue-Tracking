@@ -988,24 +988,26 @@ items:
       - { date: "2026-11-23", note: "Added to report" }
 
   - id: SR-47
-    title: "Junior suite shower drain: not connected to plumbing"
+    title: "Junior suite shower and owner's bath soaking tub: drains not connected to plumbing"
     area: "Junior Suite"
     type: Incomplete
     contract: Schumacher
     trade: Plumbing
     status: Open
     description: >
-      The shower drain in the junior suite is not connected to the drain line. Seen
-      from the basement, the drain body comes through the subfloor with no trap or
-      pipe attached. It is the only shower or tub drain in the house without a
-      connection. If the shower were used now, the water would go straight onto
-      the basement floor.
+      Two bathing fixtures are not connected to the drain line. In the junior
+      suite, seen from the basement, the shower drain body comes through the
+      subfloor with no trap or pipe attached. Under the owner's bath soaking tub,
+      the opening in the subfloor where the tub drain should come through has been
+      stuffed with insulation, and no drain, trap, or pipe is connected to it. If
+      either fixture were used now, the water would go straight into the basement.
     correction: >
-      Install the trap and connect the drain to the drain and vent system. Test the
-      shower for leaks after the connection is made, and confirm it passes the
-      plumbing inspection.
-    contract_ref: "p. 14: 4 ft shower stall (2 included)"
-    photos: [SR-47-a.jpg]
+      Install the traps and connect both drains to the drain and vent system. Test
+      the shower and the tub for leaks after the connections are made, and confirm
+      they pass the plumbing inspection.
+    contract_ref: "p. 14: 4 ft shower stall (2 included); p. 16: Mariposa soaking tub (60\" × 36\")"
+    photos: [SR-47-a.jpg, SR-47-b.jpg]
+    notes: "Photo b is the owner's bath tub drain. The tub faucet and trim are tracked separately in SR-48."
     history:
       - { date: "2026-11-27", note: "Added to report" }
 
