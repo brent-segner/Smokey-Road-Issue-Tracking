@@ -1094,3 +1094,24 @@ items:
     photos: [SR-51-a.jpg, SR-51-b.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+
+  - id: SR-52
+    title: "Trim at top of basement stairs: marked by temporary-heat propane hose fitting"
+    area: "Basement"
+    type: Workmanship
+    contract: Schumacher
+    trade: Temporary heat / finish carpentry
+    status: Open
+    description: >
+      The propane line for the temporary heaters was run down the basement stairs
+      with a hose joint resting directly against the stained trim at the top of the
+      stairs. The metal fitting has scratched and marked the finished molding,
+      leaving white scuffs through the stain.
+    correction: >
+      Reroute and support the propane hose so no fittings rest on finished
+      surfaces. Repair or replace the damaged trim and match the stain to the
+      surrounding molding.
+    contract_ref: ""
+    photos: [SR-52-a.jpg]
+    history:
+      - { date: "2026-11-29", note: "Added to report" }
