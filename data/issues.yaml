@@ -1073,3 +1073,24 @@ items:
     photos: [SR-50-a.jpg, SR-50-b.jpg, SR-50-c.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+
+  - id: SR-51
+    title: "Owner's bath soaking tub: crack in the tub"
+    area: "Owner's Suite"
+    type: Defect
+    contract: Schumacher
+    trade: Plumbing
+    status: Open
+    description: >
+      The owner's bath soaking tub has a visible crack in its finish, running down
+      the side of the tub toward the edge where it meets the tile, with brown
+      staining along it. The tub is new and has not been used.
+    correction: >
+      Replace the cracked tub. If a repair is proposed instead, provide the
+      manufacturer's written approval of the repair method and confirm it does not
+      affect the warranty.
+    contract_ref: "p. 16: Mariposa soaking tub (60\" × 36\")"
+    notes: "Faucet and trim are tracked in SR-48; the tub drain connection is in SR-47."
+    photos: [SR-51-a.jpg, SR-51-b.jpg]
+    history:
+      - { date: "2026-11-29", note: "Added to report" }
