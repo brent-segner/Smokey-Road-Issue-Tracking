@@ -1030,3 +1030,24 @@ items:
     photos: [SR-48-a.jpg]
     history:
       - { date: "2026-11-27", note: "Added to report" }
+
+  - id: SR-49
+    title: "Basement window below owner's bedroom: left unfinished, shims exposed at top"
+    area: "Basement"
+    type: Incomplete
+    contract: Schumacher
+    trade: Foundation / windows
+    status: Open
+    description: >
+      A crew removed and reinstalled the basement windows on November 28. The
+      glass block window below the owner's bedroom was left unfinished: wood shims
+      are still wedged in the gap at the top of the frame, and the opening has not
+      been sealed or trimmed.
+    correction: >
+      Finish the installation: secure the window, seal the gap at the top of the
+      frame, and trim and insulate around the opening to match the other basement
+      windows. Confirm the window is weathertight.
+    contract_ref: ""
+    photos: [SR-49-a.jpg]
+    history:
+      - { date: "2026-11-29", note: "Added to report" }
