@@ -114,43 +114,58 @@ impacts:
 items:
 
   - id: SR-01
-    title: "Front and rear porch posts: painting not done"
+    title: "Front and rear porch posts: painted below 40°F at night; uneven coverage"
     area: "Exterior: Front & Porches"
-    type: Incomplete
+    type: Workmanship
     contract: Schumacher
     trade: Painting
-    status: Open
+    status: In progress
     description: >
-      Both the front porch posts and the rear porch columns remain unpainted. The
-      contract specifies Pure White front and rear porch posts.
+      The front and rear porch posts were painted on the night of December 1,
+      under a floodlight, with temperatures below 40°F. That is colder than most
+      exterior paint manufacturers allow for application and curing. The coverage
+      is uneven, and damage to the posts was painted over rather than repaired: one
+      post has a long split along its edge, and another has a gouge with paint
+      smeared into it. The contract specifies Pure White front and rear porch
+      posts.
     correction: >
-      Do not paint in temperatures or conditions that prevent proper application,
-      adhesion, or curing. Provide a weather-appropriate plan and confirm the finish
-      will meet the specified appearance.
+      Either (1) commit in writing to repaint the posts when temperatures meet the
+      paint manufacturer's minimum for application and curing, including repairing
+      the split and gouge and any finish that fails before then, with a target
+      date; or (2) provide a credit so we can have the posts repaired and repainted
+      in suitable weather. Please also provide the product used and its minimum
+      application temperature.
     contract_ref: "p. 10: Exterior Paint, \"Pure White front and rear porch posts\""
-    photos: [SR-01-a.jpg, SR-01-b.jpg]
+    photos: [SR-01-a.jpg, SR-01-b.jpg, SR-01-c.jpg, SR-01-d.jpg, SR-01-e.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-01", note: "Posts painted at night under a floodlight, below 40°F; coverage uneven, not accepted" }
 
 
   - id: SR-02
-    title: "Front entry door and transom: black finish not applied; doorbell missing"
+    title: "Front entry door: painted below 40°F at night and now bubbling; doorbell missing"
     area: "Exterior: Front & Porches"
-    type: Incomplete
+    type: Workmanship
     contract: Schumacher
     trade: Painting
-    status: Open
+    status: In progress
     description: >
-      The front door and transom are specified to be black but remain unfinished.
-      The photo also shows that the doorbell has not been installed.
+      The front door was painted black on the night of December 1, under a
+      floodlight, with temperatures below 40°F. The finish has already started to
+      bubble, which suggests the paint is not curing properly in the cold. The
+      doorbell has still not been installed.
     correction: >
-      As with the porch posts, do not paint in unsuitable cold-weather conditions;
-      identify a method and schedule that will produce a durable finish. Install
-      the doorbell.
+      Either (1) commit in writing to strip the failed finish and repaint the door
+      and transom when temperatures meet the paint manufacturer's minimum for
+      application and curing, with a target date; or (2) provide a credit so we can
+      have the door refinished in suitable weather. Please also provide the product
+      used and its minimum application temperature. Install the doorbell.
     contract_ref: "p. 8: \"Front door and transom color: Black to match shutters\""
-    photos: [SR-02-a.jpg]
+    photos: [SR-02-a.jpg, SR-02-b.jpg, SR-02-c.jpg]
+    notes: "The night photo (from our trail camera) shows the crew working under a floodlight; it is shared with SR-01."
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-01", note: "Door painted at night under a floodlight, below 40°F; finish bubbling, not accepted" }
 
   - id: SR-03
     title: "Window screens: missing throughout"
