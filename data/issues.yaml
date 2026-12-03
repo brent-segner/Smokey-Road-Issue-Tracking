@@ -1142,3 +1142,25 @@ items:
     photos: [SR-52-a.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+
+  - id: SR-53
+    title: "Mud room door to garage: trim stain on the white door and jamb"
+    area: "Garage"
+    type: Workmanship
+    contract: Schumacher
+    trade: Painting
+    status: Open
+    description: >
+      The door was not taken down or masked before the casing was stained. Brown
+      stain is brushed onto the white door slab along the top and hinge-side
+      edges, there are drips and smears of white paint or filler on the door face,
+      and the jamb and hinge edge are smudged.
+    correction: >
+      Add this door to the painters' touch-up list: clean or sand off the stain,
+      drips, and smears, and repaint the door slab and jamb so they match the other
+      interior doors. Remove or mask doors before staining trim on any remaining
+      openings.
+    contract_ref: ""
+    photos: [SR-53-a.jpg, SR-53-b.jpg]
+    history:
+      - { date: "2026-12-02", note: "Added to report" }
