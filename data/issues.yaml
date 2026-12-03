@@ -1080,23 +1080,23 @@ items:
       - { date: "2026-11-29", note: "Added to report" }
 
   - id: SR-50
-    title: "Shower bases: no waterproof sealant where they meet the flooring and baseboard"
+    title: "Shower stalls and tub: no caulk where the side walls meet the drywall"
     area: "Whole House"
     type: Incomplete
     contract: Schumacher
-    trade: Plumbing / flooring / trim
+    trade: Plumbing / drywall / painting
     status: Open
     description: >
-      No waterproof sealant has been applied where the shower bases meet the
-      flooring and baseboard. There are open gaps between the edge of the shower
-      base and the wood-look flooring and baseboard, so water running off the
-      shower can get under the flooring and into the wall and subfloor.
+      The vertical edges where the shower stalls and the tub surround meet the
+      drywall have not been caulked. The joints along the floor and baseboard are
+      caulked, but the side walls are left open and unfinished, so water that runs
+      down the stall walls can get behind the unit and into the drywall and framing.
     correction: >
-      Clean the joints and apply a continuous bead of waterproof sealant along
-      every edge where a shower base meets the flooring, baseboard, or wall. Check
-      the flooring and baseboard near each shower for any water damage before
-      sealing.
-    contract_ref: "p. 14: 4 ft shower stall (2 included)"
+      Clean the joints and apply a continuous bead of waterproof caulk along every
+      vertical edge where a shower stall or the tub meets the drywall, from the
+      floor to the top of the unit. Touch up the adjacent paint as needed, and
+      check the drywall at those edges for any water damage before sealing.
+    contract_ref: "p. 14: 4 ft shower stall (2 included); p. 16: Mariposa soaking tub (60\" × 36\")"
     photos: [SR-50-a.jpg, SR-50-b.jpg, SR-50-c.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
