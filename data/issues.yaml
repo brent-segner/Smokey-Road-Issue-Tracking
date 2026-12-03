@@ -544,15 +544,24 @@ items:
       the white trim covering does not fully cover the wood frame, leaving bare
       wood exposed along the door opening. A protruding nail is also visible at the
       top corner.
+
+      Weatherstripping was added around the door in early December. We appreciate
+      the attempt, but it does not fix the underlying problem: the door is still
+      mounted improperly, and the gap at the top is large enough that a whole hand
+      fits between the new seal and the door. Weatherstripping can close a small
+      gap, not make up for a door that is out of position.
     correction: >
-      Inspect the door, frame, alignment, and weather seals, and correct the gaps
-      for a proper fit, weather protection, and security. Cover all exposed wood
+      Inspect the door, frame, alignment, and weather seals, and correct the door's
+      mounting so it fits the opening properly. Weatherstripping alone is not an
+      acceptable fix for gaps of this size. The finished door should close
+      evenly against the seals for weather protection and security. Cover all exposed wood
       with trim so it is protected from the weather, and remove or properly set the
       protruding nail.
     contract_ref: "p. 8: Included 16' × 7' insulated garage door"
-    photos: [SR-23-a.jpg, SR-23-b.jpg, SR-23-c.jpg, SR-23-d.jpg, SR-23-e.jpg, SR-23-f.jpg, SR-23-g.jpg, SR-23-h.jpg]
+    photos: [SR-23-a.jpg, SR-23-b.jpg, SR-23-c.jpg, SR-23-d.jpg, SR-23-e.jpg, SR-23-f.jpg, SR-23-g.jpg, SR-23-h.jpg, SR-23-i.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-02", note: "Weatherstripping added; door still mounted improperly with large gaps, not accepted" }
 
   - id: SR-24
     title: "Siding: hole at corner near garage"
