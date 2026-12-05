@@ -474,7 +474,7 @@ items:
       Finish the box, install the correct cover, and make sure the wiring is safely
       enclosed.
     contract_ref: ""
-    photos: [SR-19-a.jpg]
+    photos: [SR-19-a.jpg, SR-19-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
 
@@ -569,7 +569,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Siding
-    status: Open
+    status: Resolved
     description: >
       There is a hole in the corner siding near the garage.
     correction: >
@@ -579,6 +579,7 @@ items:
     photos: [SR-24-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-05", note: "Siding replaced; closed" }
 
   - id: SR-25
     title: "Owner's bath tile: caulk and grout overruns, raised edges"
@@ -1164,3 +1165,136 @@ items:
     photos: [SR-53-a.jpg, SR-53-b.jpg]
     history:
       - { date: "2026-12-02", note: "Added to report" }
+
+  - id: SR-54
+    title: "Coat closet: no shelf or coat rod installed"
+    area: "Whole House"
+    type: Incomplete
+    contract: Schumacher
+    trade: Finish carpentry
+    status: Open
+    description: >
+      The coat closet has no shelf or coat rod. Every other closet in the house has
+      its shelving and rod installed, so this one appears to have been missed.
+    correction: >
+      Install a shelf and coat rod in the coat closet to match the other closets.
+    contract_ref: ""
+    photos: [SR-54-a.jpg]
+    history:
+      - { date: "2026-12-05", note: "Added to report" }
+
+  - id: SR-55
+    title: "Door from great room to basement and owner's suite: no door stop"
+    area: "Great Room & Fireplace"
+    type: Incomplete
+    contract: Schumacher
+    trade: Finish carpentry
+    status: Open
+    description: >
+      The door between the great room and the hallway to the basement and owner's
+      suite has no door stop, either a baseboard stop or a hinge-pin stop. When the
+      door is opened, nothing keeps the door, knob, or casing from hitting the wall
+      and baseboard behind it.
+    correction: >
+      Install a door stop to match the hardware on the other doors in the house,
+      and repair any wall or trim damage already caused by the door swinging open.
+    contract_ref: ""
+    photos: [SR-55-a.jpg]
+    history:
+      - { date: "2026-12-05", note: "Added to report" }
+
+  - id: SR-56
+    title: "Basement floor slab: crack almost 10 feet long and up to nearly 1 inch wide"
+    area: "Basement"
+    type: Defect
+    contract: Schumacher
+    trade: Concrete / foundation
+    status: Open
+    description: >
+      The basement floor slab now has a crack almost 10 feet long, measuring close
+      to an inch wide in places. It runs across the slab from a corner at the
+      base of the wall, crosses a saw-cut control joint rather than
+      following it, and the edges are jagged and opened up along its length. A
+      crack this wide is beyond normal hairline shrinkage cracking in a new slab.
+    correction: >
+      Have a licensed structural engineer evaluate the crack and determine the
+      cause (for example, settlement, subgrade preparation, or water under the
+      slab), and provide the engineer's findings to us in writing. Repair the slab
+      as the engineer recommends, and confirm the foundation walls are not
+      affected.
+    contract_ref: ""
+    photos: [SR-56-a.jpg, SR-56-b.jpg]
+    history:
+      - { date: "2026-12-05", note: "Added to report" }
+
+  - id: SR-57
+    title: "Birds trapped inside the house: droppings on windows, new carpet, and stained sills"
+    area: "Whole House"
+    type: Damage
+    contract: Schumacher
+    trade: Site supervision / cleaning
+    status: Open
+    description: >
+      When we arrived on December 5, several birds were trapped inside the house,
+      on the first floor and in the basement. They have left droppings on the
+      windows and trim, the walls, the brand-new carpet, and the newly stained
+      window sills. We were able to get the birds out of the first floor but not
+      out of the basement, where they are still inside. They appear to be getting
+      in through the open basement window, and the door to the basement had been
+      left open, letting them into the main floor. We closed the basement door.
+    correction: >
+      Remove the remaining birds from the basement and close or secure the
+      opening they are using to get in. Keep exterior doors and windows closed
+      when no one is working. Professionally clean and sanitize every affected
+      surface (bird droppings can carry harmful bacteria and fungi), including the
+      carpet, walls, windows, and trim. Refinish any stained sills or trim where
+      the droppings have marked the finish.
+    contract_ref: ""
+    photos: [SR-57-a.jpg, SR-57-b.jpg, SR-57-c.jpg, SR-57-d.jpg]
+    notes: "Photo d is a still from our video of the birds flying inside a first-floor room."
+    history:
+      - { date: "2026-12-05", note: "Added to report" }
+
+  - id: SR-58
+    title: "Water heater drain pan: too small, and not piped to the floor drain"
+    area: "Basement"
+    type: Workmanship
+    contract: Schumacher
+    trade: Plumbing
+    status: Open
+    description: >
+      The catch pan under the basement water heater is too small. The relief
+      valve discharge pipe lands outside the pan instead of inside it, and the
+      pan's own drain outlet is not connected to anything, so any water that
+      collects in the pan has nowhere to go. A basement floor drain is only a few
+      feet away.
+    correction: >
+      Replace the pan with one sized for the water heater so the discharge pipe
+      falls within it, and pipe the pan's drain outlet to the basement floor
+      drain.
+    contract_ref: ""
+    photos: [SR-58-a.jpg]
+    history:
+      - { date: "2026-12-05", note: "Added to report" }
+
+  - id: SR-59
+    title: "Interior light fixtures left outside in the rain for several days"
+    area: "Site & Driveway"
+    type: Damage
+    contract: Schumacher
+    trade: Site supervision / electrical
+    status: Open
+    description: >
+      The boxed interior light fixtures for the house have been sitting outside on
+      an uncovered pallet for several days, through rain. The cartons are
+      water-stained and the packing tape is wet. The boxes have not been opened,
+      so no one has checked whether the fixtures inside were damaged by water.
+    correction: >
+      Move the fixtures indoors to a dry space. Before installation, open and
+      inspect each fixture for water damage, corrosion, or broken glass, and
+      replace any that are damaged at no cost to us. Please confirm in writing that
+      the inspection was done and list any fixtures that were replaced.
+    contract_ref: ""
+    photos: [SR-59-a.jpg, SR-59-b.jpg]
+    history:
+      - { date: "2026-12-05", note: "Added to report" }
