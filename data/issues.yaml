@@ -1041,30 +1041,49 @@ items:
       - { date: "2026-12-08", note: "Shower and tub drains connected; closed" }
 
   - id: SR-48
-    title: "Owner's bath soaking tub: faucet drilled into the entry side of the tub; tub needs replacing"
+    title: "Owner's bath soaking tub: unsafe faucet placement and cracked tub"
     area: "Owner's Suite"
     type: Workmanship
     contract: Schumacher
     trade: Plumbing
     status: In progress
     description: >
-      The deck-mounted faucet for the owner's bath soaking tub has now been
-      installed, but it was placed along the long, open side of the tub, the side
-      you step over to get in and out. The spout and both handles sit right where
-      you would step or hold on, which makes it harder and less safe to enter or
-      exit the tub. On Schumacher's own 3D model of the Savannah plan, the faucet is
-      at the end of the tub, against the wall, which is the normal placement.
+      The deck-mounted faucet assembly was installed along the long, open side of
+      the soaking tub, the side occupants must step over to enter and exit. The
+      spout and both handles protrude directly into the access area, creating an
+      unnecessary and foreseeable safety hazard. Entering or exiting a wet tub
+      already presents a slip-and-fall risk; placing rigid metal fixtures in the
+      stepping and support area increases the potential for someone to lose their
+      balance, strike the fixtures, or sustain an injury. It also obstructs the
+      natural area where an occupant would sit to safely swing their legs into or
+      out of the tub.
 
-      To mount the faucet there, holes were drilled through the tub's deck. Moving
-      the faucet now would leave those holes in the tub, so it cannot simply be
-      relocated.
+      This placement is inconsistent with the faucet location depicted in
+      Schumacher's own 3D model of the Savannah plan, which shows the faucet
+      assembly at the end of the tub, against the wall, leaving the open
+      entry/exit side unobstructed.
+
+      Because the faucet holes have already been drilled through the tub deck,
+      relocating the fixtures would leave permanent, unnecessary openings in the
+      existing tub. Additionally, the tub has a crack documented separately under
+      SR-51.
     correction: >
-      Replace the tub, and install the faucet, handles, and supply lines at the end
-      of the new tub, as shown on Schumacher's Savannah model, so the entry side is
-      clear. Repair or replace the surrounding deck tile and any surfaces affected.
-      Install the drain and overflow trim, test for leaks, and confirm hot and cold
-      supply and drainage work correctly. The tub also has a crack (SR-51), which
-      replacement will address as well.
+      Replace the soaking tub in its entirety and reinstall the faucet, handles,
+      and supply lines at the end of the replacement tub, against the wall,
+      consistent with the placement depicted in Schumacher's Savannah model and
+      the tub manufacturer's installation specifications. The entire long, open
+      side used for entry and exit must remain free of faucet fixtures and other
+      obstructions.
+
+      Repair or replace all surrounding deck tile and any other surfaces affected
+      by the removal and replacement. Properly install the drain and overflow
+      assembly, verify all plumbing connections, test for leaks, and confirm that
+      hot and cold water supply and drainage function correctly.
+
+      The existing installation is not an acceptable resolution and should not be
+      considered complete. Replacement is necessary to address both the unsafe
+      fixture placement and the documented crack without leaving abandoned faucet
+      holes or compromising the finished installation.
     contract_ref: "p. 14: Woodhurst tub/deck-mounted faucet (stainless); p. 16: Mariposa soaking tub (60\" × 36\")"
     photos: [SR-48-a.jpg, SR-48-b.jpg, SR-48-c.jpg]
     history:
@@ -1217,15 +1236,15 @@ items:
       - { date: "2026-12-05", note: "Added to report" }
 
   - id: SR-56
-    title: "Basement floor slab: crack almost 10 feet long and up to nearly 1 inch wide"
+    title: "Basement floor slab: crack about 14 feet long and 1/4 inch wide"
     area: "Basement"
     type: Defect
     contract: Schumacher
     trade: Concrete / foundation
     status: Open
     description: >
-      The basement floor slab now has a crack almost 10 feet long, measuring close
-      to an inch wide in places. It runs across the slab from a corner at the
+      The basement floor slab has a crack that measures about 14 feet long and
+      about 1/4 inch wide. It runs across the slab from a corner at the
       base of the wall, crosses a saw-cut control joint rather than
       following it, and the edges are jagged and opened up along its length. A
       crack this wide is beyond normal hairline shrinkage cracking in a new slab.

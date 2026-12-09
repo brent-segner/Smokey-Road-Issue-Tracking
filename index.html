@@ -181,7 +181,7 @@ function card(it){
       <span class="b">${esc(it.type)}</span><span class="b">${esc(it.area)}</span><span class="b">Trade: ${esc(it.trade)}</span></div>
     <div class="grid">
       <p class="field"><span class="k">Issue</span>${esc(String(it.description).trim()).replace(/\n/g,"<br>")}</p>
-      <p class="field"><span class="k">Requested correction</span>${esc(it.correction)}</p>
+      <p class="field"><span class="k">Requested correction</span>${esc(String(it.correction).trim()).replace(/\n/g,"<br>")}</p>
       ${it.contract_ref?`<p class="field full"><span class="k">Contract reference</span>${esc(it.contract_ref)}</p>`:""}
       ${(it.links||[]).length?`<p class="field full"><span class="k">Links</span>${it.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(" · ")}</p>`:""}
       ${it.response?`<p class="field full"><span class="k">Builder response</span>${esc(it.response)}</p>`:""}
