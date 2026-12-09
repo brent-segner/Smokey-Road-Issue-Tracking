@@ -1021,7 +1021,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Plumbing
-    status: Open
+    status: Resolved
     description: >
       Two bathing fixtures are not connected to the drain line. In the junior
       suite, seen from the basement, the shower drain body comes through the
@@ -1038,26 +1038,38 @@ items:
     notes: "Photo b is the owner's bath tub drain. The tub faucet and trim are tracked separately in SR-48."
     history:
       - { date: "2026-11-27", note: "Added to report" }
+      - { date: "2026-12-08", note: "Shower and tub drains connected; closed" }
 
   - id: SR-48
-    title: "Owner's bath soaking tub: faucet and drain trim not installed"
+    title: "Owner's bath soaking tub: faucet drilled into the entry side of the tub; tub needs replacing"
     area: "Owner's Suite"
-    type: Incomplete
+    type: Workmanship
     contract: Schumacher
     trade: Plumbing
-    status: Open
+    status: In progress
     description: >
-      The deck-mounted faucet for the owner's bath soaking tub has not been
-      installed. The faucet and its parts are still boxed inside the tub, and the
-      overflow opening has no trim. This may still be in progress, but we are
-      listing it so it is not missed before completion.
+      The deck-mounted faucet for the owner's bath soaking tub has now been
+      installed, but it was placed along the long, open side of the tub, the side
+      you step over to get in and out. The spout and both handles sit right where
+      you would step or hold on, which makes it harder and less safe to enter or
+      exit the tub. On Schumacher's own 3D model of the Savannah plan, the faucet is
+      at the end of the tub, against the wall, which is the normal placement.
+
+      To mount the faucet there, holes were drilled through the tub's deck. Moving
+      the faucet now would leave those holes in the tub, so it cannot simply be
+      relocated.
     correction: >
-      Install and connect the tub faucet, drain, and overflow trim. Test for leaks
-      and confirm hot and cold supply and drainage work correctly.
+      Replace the tub, and install the faucet, handles, and supply lines at the end
+      of the new tub, as shown on Schumacher's Savannah model, so the entry side is
+      clear. Repair or replace the surrounding deck tile and any surfaces affected.
+      Install the drain and overflow trim, test for leaks, and confirm hot and cold
+      supply and drainage work correctly. The tub also has a crack (SR-51), which
+      replacement will address as well.
     contract_ref: "p. 14: Woodhurst tub/deck-mounted faucet (stainless); p. 16: Mariposa soaking tub (60\" × 36\")"
-    photos: [SR-48-a.jpg]
+    photos: [SR-48-a.jpg, SR-48-b.jpg, SR-48-c.jpg]
     history:
       - { date: "2026-11-27", note: "Added to report" }
+      - { date: "2026-12-08", note: "Faucet installed on the entry side of the tub instead of the end; not accepted" }
 
   - id: SR-49
     title: "Basement window below owner's bedroom: left unfinished, shims exposed at top"
@@ -1065,7 +1077,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Foundation / windows
-    status: Open
+    status: Resolved
     description: >
       A crew removed and reinstalled the basement windows on November 28. The
       glass block window below the owner's bedroom was left unfinished: wood shims
@@ -1079,6 +1091,7 @@ items:
     photos: [SR-49-a.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+      - { date: "2026-12-08", note: "Basement window finished; closed" }
 
   - id: SR-50
     title: "Shower stalls and tub: no caulk where the side walls meet the drywall"
@@ -1242,6 +1255,10 @@ items:
       out of the basement, where they are still inside. They appear to be getting
       in through the open basement window, and the door to the basement had been
       left open, letting them into the main floor. We closed the basement door.
+
+      The last photo is a still from our video of the birds flying around inside a
+      first-floor room; the website can only show still images. We are happy to
+      forward the videos if needed.
     correction: >
       Remove the remaining birds from the basement and close or secure the
       opening they are using to get in. Keep exterior doors and windows closed
@@ -1251,7 +1268,6 @@ items:
       the droppings have marked the finish.
     contract_ref: ""
     photos: [SR-57-a.jpg, SR-57-b.jpg, SR-57-c.jpg, SR-57-d.jpg]
-    notes: "Photo d is a still from our video of the birds flying inside a first-floor room."
     history:
       - { date: "2026-12-05", note: "Added to report" }
 
