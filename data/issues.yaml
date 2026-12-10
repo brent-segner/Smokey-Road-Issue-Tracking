@@ -351,21 +351,25 @@ items:
       - { date: "2026-11-19", note: "Added to report" }
 
   - id: SR-12
-    title: "Porch concrete forms: wood left in place"
+    title: "Porch concrete forms: shims left in place, area not cleaned up"
     area: "Exterior: Front & Porches"
     type: Incomplete
     contract: Schumacher
     trade: Concrete
-    status: Open
+    status: In progress
     description: >
       Wood forms used to pour the front and rear porch concrete remain in place.
+
+      As of December 10, the wood forms have been removed, but the shims are still
+      in place and the area has not been cleaned up.
     correction: >
-      Remove the remaining forms and clean and finish the exposed concrete edges
-      without damaging the concrete or adjacent finishes.
+      Remove the remaining shims, clean up the area, and finish the exposed concrete
+      edges without damaging the concrete or adjacent finishes.
     contract_ref: ""
     photos: [SR-12-a.jpg, SR-12-b.jpg, SR-12-c.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-10", note: "Wood forms removed; shims still in place and area not cleaned up" }
 
   - id: SR-13
     title: "Owner's bath floor register: does not fit opening"
@@ -479,21 +483,28 @@ items:
       - { date: "2026-11-19", note: "Added to report" }
 
   - id: SR-20
-    title: "Owner's closet: drywall left open after electrical work"
+    title: "Owner's closet: drywall patch not yet painted"
     area: "Owner's Suite"
     type: Incomplete
     contract: Schumacher
     trade: Drywall / paint
-    status: Open
+    status: In progress
     description: >
       Drywall in the owner's closet remains open and damaged where the electrician
       added a light switch and wiring that had been left out.
+
+      As of December 10, the drywall has been patched but not yet painted.
+
+      For the record: because the original framing put the door in the wrong
+      place, the light switch ended up in an unusual position. We are not asking
+      for it to be moved, but we want that noted.
     correction: >
-      Patch, sand, prime, and paint the area so it blends with the surrounding wall.
+      Prime and paint the patched area so it blends with the surrounding wall.
     contract_ref: ""
     photos: [SR-20-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-10", note: "Drywall patched; paint still needed" }
 
   - id: SR-21
     title: "Paint: thin coverage and paint on cabinets and trim"
@@ -938,7 +949,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Septic installer
-    status: Open
+    status: Resolved
     description: >
       The septic system alarm has not been installed and mounted on the house. We
       were told it was waiting on the septic installer to obtain the alarm.
@@ -950,6 +961,7 @@ items:
     notes: "Photo shared with SR-36 (same exterior wall)."
     history:
       - { date: "2026-11-20", note: "Added to report" }
+      - { date: "2026-12-10", note: "Septic alarm installed; closed" }
 
   - id: SR-44
     title: "Under-sink outlets: not enough for appliances; no path for dishwasher plug"
@@ -1221,7 +1233,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Finish carpentry
-    status: Open
+    status: Resolved
     description: >
       The door between the great room and the hallway to the basement and owner's
       suite has no door stop, either a baseboard stop or a hinge-pin stop. When the
@@ -1234,6 +1246,7 @@ items:
     photos: [SR-55-a.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
+      - { date: "2026-12-10", note: "Door stop installed; closed" }
 
   - id: SR-56
     title: "Basement floor slab: crack about 14 feet long and 1/4 inch wide"
