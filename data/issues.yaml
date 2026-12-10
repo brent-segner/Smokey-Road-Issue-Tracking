@@ -1346,3 +1346,26 @@ items:
     photos: [SR-59-a.jpg, SR-59-b.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
+
+  - id: SR-60
+    title: "Basement stairway: no light installed; top switch does nothing"
+    area: "Basement"
+    type: Incomplete
+    contract: Schumacher
+    trade: Electrical (Troyer)
+    status: Open
+    description: >
+      There is no light fixture over the basement stairs, so the light switch at
+      the top of the stairs does not control anything. Right now the only way to
+      turn on a light is to walk all the way down the stairs in the dark to the
+      switch at the bottom, which is a fall hazard.
+    correction: >
+      Install the stairway light and wire it so it can be turned on from both the
+      top and the bottom of the stairs, and test both switches. The residential
+      building code and the National Electrical Code (NEC 210.70) require interior
+      stairway lighting with a switch at each floor level when a stairway has six
+      or more risers.
+    contract_ref: ""
+    photos: [SR-60-a.jpg]
+    history:
+      - { date: "2026-12-10", note: "Added to report" }
