@@ -1125,24 +1125,24 @@ items:
       - { date: "2026-12-08", note: "Basement window finished; closed" }
 
   - id: SR-50
-    title: "Shower stalls and tub: no caulk where the side walls meet the drywall"
+    title: "Every bathroom: tubs and showers not caulked where they meet the drywall"
     area: "Whole House"
     type: Incomplete
     contract: Schumacher
     trade: Plumbing / drywall / painting
     status: Open
     description: >
-      The vertical edges where the shower stalls and the tub surround meet the
-      drywall have not been caulked. The joints along the floor and baseboard are
+      In every bathroom, the vertical edges where the tubs and shower stalls meet
+      the drywall have not been caulked. The joints along the floor and baseboard are
       caulked, but the side walls are left open and unfinished, so water that runs
       down the stall walls can get behind the unit and into the drywall and framing.
     correction: >
-      Clean the joints and apply a continuous bead of waterproof caulk along every
-      vertical edge where a shower stall or the tub meets the drywall, from the
-      floor to the top of the unit. Touch up the adjacent paint as needed, and
+      Fully caulk every bathroom. Clean the joints and apply a continuous bead of
+      waterproof caulk along every edge where a tub or shower stall meets the
+      drywall, from the floor to the top of the unit. Touch up the adjacent paint as needed, and
       check the drywall at those edges for any water damage before sealing.
     contract_ref: "p. 14: 4 ft shower stall (2 included); p. 16: Mariposa soaking tub (60\" × 36\")"
-    photos: [SR-50-a.jpg, SR-50-b.jpg, SR-50-c.jpg]
+    photos: [SR-50-a.jpg, SR-50-b.jpg, SR-50-c.jpg, SR-50-d.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
 
@@ -1367,5 +1367,89 @@ items:
       or more risers.
     contract_ref: ""
     photos: [SR-60-a.jpg]
+    history:
+      - { date: "2026-12-10", note: "Added to report" }
+
+  - id: SR-61
+    title: "Owner's walk-in closet: attic access shown on the final plans was not installed"
+    area: "Owner's Suite"
+    type: Not as contracted
+    contract: Schumacher
+    trade: Framing / drywall
+    status: Open
+    description: >
+      The final CAD plans show an attic access opening, labeled "ATTIC RGH
+      22-1/2" x 32"", in the ceiling of the owner's walk-in closet. No attic access was installed
+      there. The plan excerpt is attached.
+    correction: >
+      Frame and install the 22-1/2" x 32" attic access in the owner's walk-in
+      closet ceiling as shown on the final plans, with a finished, insulated and
+      weatherstripped hatch, and patch and paint the surrounding ceiling.
+    contract_ref: "Final CAD plans: Owner's suite W.I.C., attic access rough opening 22-1/2\" x 32\""
+    photos: [SR-61-a.jpg]
+    history:
+      - { date: "2026-12-10", note: "Added to report" }
+
+  - id: SR-62
+    title: "Garage attic access: sealed shut"
+    area: "Garage"
+    type: Defect
+    contract: Schumacher
+    trade: Drywall / paint
+    status: Open
+    description: >
+      The attic access in the garage has been sealed shut and cannot be opened.
+      With no access in the owner's closet either (SR-61), there is currently no
+      usable way into the attic for inspection, maintenance, or repairs.
+    correction: >
+      Open the garage attic access and finish it so the hatch can be opened and
+      closed, while keeping the garage fire separation and insulation intact.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-10", note: "Added to report" }
+
+  - id: SR-63
+    title: "Hall bathroom door: will not close or lock"
+    area: "Whole House"
+    type: Workmanship
+    contract: Schumacher
+    trade: Finish carpentry
+    status: Open
+    description: >
+      The hall bathroom door cannot be fully closed or locked. The latch does not
+      line up with the strike plate in the jamb, so the door will not latch shut,
+      and the privacy lock cannot be used. It appears to be an alignment problem
+      with the door, its hinges, or the strike.
+    correction: >
+      Adjust the door, hinges, or strike plate so the door closes fully, latches
+      securely, and locks, and touch up any trim or finish affected by the
+      adjustment.
+    contract_ref: ""
+    photos: [SR-63-a.jpg]
+    history:
+      - { date: "2026-12-10", note: "Added to report" }
+
+  - id: SR-64
+    title: "Front entry door: deadbolt will not lock; weatherstripping missing"
+    area: "Exterior: Front & Porches"
+    type: Defect
+    contract: Schumacher
+    trade: Doors / finish carpentry
+    status: Open
+    description: >
+      The deadbolt on the front entry door does not lock; the bolt does not line up
+      with the strike in the jamb. The door's weatherstripping is also missing. It
+      is not clear whether the missing weatherstripping is causing the misalignment
+      or whether there is a larger problem with how the door or frame is set. As it
+      stands, the main entry to the house cannot be securely locked.
+    correction: >
+      Install the missing weatherstripping, then check the door and frame for
+      plumb, level, and square. Adjust the door, hinges, or strike (or reset the
+      frame if needed) so the deadbolt throws fully and locks smoothly, and the
+      door seals against the weatherstripping when closed.
+    contract_ref: ""
+    photos: []
+    notes: "Related to SR-02 (front door finish)."
     history:
       - { date: "2026-12-10", note: "Added to report" }
