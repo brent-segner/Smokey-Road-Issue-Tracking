@@ -1262,7 +1262,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Plumbing
-    status: Open
+    status: Resolved
     description: >
       The catch pan under the basement water heater is too small. The relief
       valve discharge pipe lands outside the pan instead of inside it, and the
@@ -1274,9 +1274,10 @@ items:
       falls within it, and pipe the pan's drain outlet to the basement floor
       drain.
     contract_ref: ""
-    photos: [SR-58-a.jpg]
+    photos: [SR-58-a.jpg, SR-58-b.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
+      - { date: "2026-12-12", note: "Resolved: pan now piped to the floor drain; relief valve discharge pipe bent to end inside the existing pan rather than replacing the pan with a larger one (photo b)" }
 
   - id: SR-59
     title: "Interior light fixtures left outside in the rain for several days"
@@ -1426,3 +1427,66 @@ items:
     photos: []
     history:
       - { date: "2026-12-11", note: "Added to report" }
+
+  - id: SR-66
+    title: "Basement floor: concrete left on the slab from the glass block window replacement"
+    area: "Basement"
+    type: Workmanship
+    contract: Schumacher
+    trade: Foundation / windows
+    status: Open
+    description: >
+      When the basement glass block windows were removed and reinstalled, the crew
+      left concrete and mortar droppings on the basement floor and did not clean them
+      up. The droppings have hardened in clumps on the slab along the foundation
+      walls. They prevent the floor from being sealed or coated with epoxy.
+    correction: >
+      Remove all hardened concrete and mortar from the basement slab without gouging
+      or damaging the floor, and leave the surface clean and smooth enough to accept
+      an epoxy coating.
+    contract_ref: ""
+    photos: [SR-66-a.jpg, SR-66-b.jpg, SR-66-c.jpg]
+    history:
+      - { date: "2026-12-12", note: "Added to report" }
+
+  - id: SR-67
+    title: "Basement floor: dried mud left from when the basement flooded"
+    area: "Basement"
+    type: Incomplete
+    contract: Schumacher
+    trade: Cleaning
+    status: Open
+    description: >
+      Earlier in the year, while the egress window opening was left open without a
+      window (see SR-15), the basement flooded and sat with standing water and mud.
+      The dried mud residue was never cleaned off the slab. Like the concrete in
+      SR-66, it prevents the floor from being sealed or coated with epoxy.
+    correction: >
+      Clean the entire basement slab of mud and silt residue, down to bare concrete,
+      so the floor is ready for an epoxy coating.
+    contract_ref: ""
+    notes: "The mottled mud film is visible around the concrete clumps in the SR-66 photos."
+    photos: []
+    history:
+      - { date: "2026-12-12", note: "Added to report" }
+
+  - id: SR-68
+    title: "Basement: sewer pipe support strap left hanging"
+    area: "Basement"
+    type: Workmanship
+    contract: Schumacher
+    trade: Plumbing
+    status: Open
+    description: >
+      One of the metal hanger straps supporting the main sewer/drain pipe along the
+      basement beam has been left disconnected and hanging loose, apparently after
+      the water lines were run. The pipe is missing that support point.
+    correction: >
+      Re-secure the hanger strap (or install a new hanger) so the drain pipe is
+      supported at this point, keeping the pipe's slope and the support spacing
+      required for PVC drain lines (every 4 ft horizontally, per the plumbing code).
+    contract_ref: ""
+    photos: [SR-68-a.jpg]
+    history:
+      - { date: "2026-12-12", note: "Added to report" }
+
