@@ -618,15 +618,18 @@ items:
     trade: Electrical (Troyer)
     status: Open
     description: >
-      The TV outlet above the fireplace was supposed to be a 5×7-inch recessed box
-      with more than two standard outlets. A standard two-outlet receptacle was
-      installed instead.
+      The TV outlet above the fireplace was supposed to be a recessed box with four
+      outlets, enough for the TV, the sound bar, and the motorized mantel mount
+      arm. A standard two-outlet receptacle was installed instead, and it is not
+      recessed.
     correction: >
       Troyer has been paid for this work and should complete it. Replace the
-      receptacle with the agreed recessed box before the fireplace stone is
-      installed. Locate it as described in SR-42, item 3: about 24" off centerline,
-      clear of the TV mount recess opening, and hidden behind the raised TV. Confirm
-      the exact location with us before cutting.
+      receptacle with a recessed four-outlet box. The exact implementation is
+      Troyer's call, but the box and plugs must sit recessed behind the face of the
+      stone so the TV can rest flat against the stone when fully raised. Locate it
+      as described in SR-42, item 3: about 24" off centerline, clear of the TV
+      mount recess opening, and hidden behind the raised TV. Confirm the exact
+      location with us before cutting.
     contract_ref: "Troyer agreement (homeowner-paid)"
     photos: [SR-26-a.jpg]
     history:
@@ -1047,60 +1050,10 @@ items:
       they pass the plumbing inspection.
     contract_ref: "p. 14: 4 ft shower stall (2 included); p. 16: Mariposa soaking tub (60\" × 36\")"
     photos: [SR-47-a.jpg, SR-47-b.jpg]
-    notes: "Photo b is the owner's bath tub drain. The tub faucet and trim are tracked separately in SR-48."
+    notes: "Photo b is the owner's bath tub drain."
     history:
       - { date: "2026-11-27", note: "Added to report" }
       - { date: "2026-12-08", note: "Shower and tub drains connected; closed" }
-
-  - id: SR-48
-    title: "Owner's bath soaking tub: unsafe faucet placement and cracked tub"
-    area: "Owner's Suite"
-    type: Workmanship
-    contract: Schumacher
-    trade: Plumbing
-    status: In progress
-    description: >
-      The deck-mounted faucet assembly was installed along the long, open side of
-      the soaking tub, the side occupants must step over to enter and exit. The
-      spout and both handles protrude directly into the access area, creating an
-      unnecessary and foreseeable safety hazard. Entering or exiting a wet tub
-      already presents a slip-and-fall risk; placing rigid metal fixtures in the
-      stepping and support area increases the potential for someone to lose their
-      balance, strike the fixtures, or sustain an injury. It also obstructs the
-      natural area where an occupant would sit to safely swing their legs into or
-      out of the tub.
-
-      This placement is inconsistent with the faucet location depicted in
-      Schumacher's own 3D model of the Savannah plan, which shows the faucet
-      assembly at the end of the tub, against the wall, leaving the open
-      entry/exit side unobstructed.
-
-      Because the faucet holes have already been drilled through the tub deck,
-      relocating the fixtures would leave permanent, unnecessary openings in the
-      existing tub. Additionally, the tub has a crack documented separately under
-      SR-51.
-    correction: >
-      Replace the soaking tub in its entirety and reinstall the faucet, handles,
-      and supply lines at the end of the replacement tub, against the wall,
-      consistent with the placement depicted in Schumacher's Savannah model and
-      the tub manufacturer's installation specifications. The entire long, open
-      side used for entry and exit must remain free of faucet fixtures and other
-      obstructions.
-
-      Repair or replace all surrounding deck tile and any other surfaces affected
-      by the removal and replacement. Properly install the drain and overflow
-      assembly, verify all plumbing connections, test for leaks, and confirm that
-      hot and cold water supply and drainage function correctly.
-
-      The existing installation is not an acceptable resolution and should not be
-      considered complete. Replacement is necessary to address both the unsafe
-      fixture placement and the documented crack without leaving abandoned faucet
-      holes or compromising the finished installation.
-    contract_ref: "p. 14: Woodhurst tub/deck-mounted faucet (stainless); p. 16: Mariposa soaking tub (60\" × 36\")"
-    photos: [SR-48-a.jpg, SR-48-b.jpg, SR-48-c.jpg]
-    history:
-      - { date: "2026-11-27", note: "Added to report" }
-      - { date: "2026-12-08", note: "Faucet installed on the entry side of the tub instead of the end; not accepted" }
 
   - id: SR-49
     title: "Basement window below owner's bedroom: left unfinished, shims exposed at top"
@@ -1162,7 +1115,7 @@ items:
       manufacturer's written approval of the repair method and confirm it does not
       affect the warranty.
     contract_ref: "p. 16: Mariposa soaking tub (60\" × 36\")"
-    notes: "Faucet and trim are tracked in SR-48; the tub drain connection is in SR-47."
+    notes: "The tub drain connection is in SR-47."
     photos: [SR-51-a.jpg, SR-51-b.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
@@ -1453,3 +1406,23 @@ items:
     notes: "Related to SR-02 (front door finish)."
     history:
       - { date: "2026-12-10", note: "Added to report" }
+
+  - id: SR-65
+    title: "Bedroom 3 closet outlet: installed crooked; bottom receptacle will not accept a plug"
+    area: "Bedroom 3"
+    type: Defect
+    contract: Schumacher
+    trade: Electrical (Troyer)
+    status: Open
+    description: >
+      The outlet inside the Bedroom 3 closet is installed at an angle, and a plug
+      cannot be inserted into the bottom receptacle, so the device may be
+      defective. Other outlets in the house have not yet been checked for the same
+      problem.
+    correction: >
+      Replace the receptacle and reset it level in the box, then test both
+      receptacles. Check the other outlets in the house for the same problem.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-11", note: "Added to report" }
