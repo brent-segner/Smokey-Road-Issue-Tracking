@@ -2,7 +2,8 @@
 
 Usage (from the repo root):
     pip install playwright pyyaml && python -m playwright install chromium
-    python scripts/make_pdf.py              # all items, grouped by area
+    python scripts/make_pdf.py              # open items only (resolved/deferred left out), grouped by area
+    python scripts/make_pdf.py --full       # every item, including resolved and deferred
     python scripts/make_pdf.py --party Troyer   # only the Troyer items
 
 The PDF is what gets emailed each week, so the dated copy in reports/ is the
@@ -18,6 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--party", choices=["Schumacher", "Troyer"], help="limit to one responsible party")
+    ap.add_argument("--full", action="store_true", help="include resolved and deferred items")
     ap.add_argument("--chrome", help="path to a Chrome/Chromium executable (optional)")
     args = ap.parse_args()
 
@@ -29,10 +31,12 @@ def main():
         port = httpd.server_address[1]
         threading.Thread(target=httpd.serve_forever, daemon=True).start()
 
-        frag = ""
+        params = {}
         if args.party:
-            value = "Schumacher" if args.party == "Schumacher" else "Troyer (homeowner contract)"
-            frag = "#" + urllib.parse.urlencode({"c": value})
+            params["c"] = "Schumacher" if args.party == "Schumacher" else "Troyer (homeowner contract)"
+        if not args.full:
+            params["brief"] = "1"
+        frag = "#" + urllib.parse.urlencode(params) if params else ""
 
         today = datetime.date.today().isoformat()
         suffix = f"-{args.party.lower()}" if args.party else ""

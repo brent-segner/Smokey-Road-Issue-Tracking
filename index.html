@@ -91,7 +91,7 @@
     @page{size:Letter;margin:.55in .5in}
     body{background:#fff;font-size:9.5pt;line-height:1.4}
     h1{font-size:16pt}
-    .stats{grid-template-columns:repeat(6,1fr);gap:6px}.stat{padding:6px 8px}.stat b{font-size:15pt}.stat span{font-size:7pt}
+    .stats{grid-template-columns:repeat(7,1fr);gap:6px}.stat{padding:6px 8px}.stat b{font-size:15pt}.stat span{font-size:7pt}
     .intro{padding:8px 10px;font-size:9pt}
     .title{font-size:10.5pt}.badges{margin:4px 0 6px}.b{font-size:7.5pt;padding:1px 6px}
     .grid{gap:0 16px}.field{font-size:9pt;margin-bottom:3px}.field .k{font-size:7pt}
@@ -157,10 +157,12 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const cls=s=>"s-"+String(s).replace(/\s+/g,"-");
 const fmtDate=d=>{if(!d)return"";const [y,m,dd]=String(d).split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})};
 
+const BRIEF=new URLSearchParams(location.hash.slice(1)).get("brief")==="1";
 function readState(){const p=new URLSearchParams(location.hash.slice(1));
   $("#grp").value=p.get("g")||"area";$("#fc").value=p.get("c")||"";$("#ft").value=p.get("t")||"";$("#fs").value=p.get("s")||"";$("#q").value=p.get("q")||"";}
 function writeState(){const p=new URLSearchParams();
   [["g",$("#grp").value,"area"],["c",$("#fc").value,""],["t",$("#ft").value,""],["s",$("#fs").value,""],["q",$("#q").value,""]].forEach(([k,v,d])=>{if(v!==d)p.set(k,v)});
+  if(BRIEF)p.set("brief","1");
   history.replaceState(null,"",p.toString()?"#"+p:location.pathname);}
 
 function commentLink(it){
@@ -194,7 +196,7 @@ function card(it){
 function render(){
   writeState();
   const g=$("#grp").value,c=$("#fc").value,t=$("#ft").value,s=$("#fs").value,q=$("#q").value.trim().toLowerCase();
-  const shown=items.filter(it=>(!c||it.contract===c)&&(!t||it.type===t)&&(!s||(s==="__active"?!CLOSED.has(it.status)&&it.status!=="Not correctable":it.status===s))
+  const shown=items.filter(it=>(!BRIEF||!CLOSED.has(it.status))&&(!c||it.contract===c)&&(!t||it.type===t)&&(!s||(s==="__active"?!CLOSED.has(it.status)&&it.status!=="Not correctable":it.status===s))
     &&(!q||[it.id,it.title,it.description,it.area,it.trade,it.correction].join(" ").toLowerCase().includes(q)));
   $("#count").textContent=`Showing ${shown.length} of ${items.length} items`;
   let order, key;
@@ -264,7 +266,10 @@ fetch("data/issues.yaml",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r
   document.title=R.title; $("#t").textContent=R.title;
   $("#meta").textContent=`${R.homeowners} · Builder: ${R.builder} · Last updated ${fmtDate(R.last_updated)}`;
   $("#intro").innerHTML=[R.intro,R.request,R.disclaimer].filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join("");
-  $("#printnote").textContent=`Printed ${new Date().toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}. Current version is kept online; item IDs do not change between versions.`;
+  const site=R.repo?`https://${R.repo.split("/")[0].toLowerCase()}.github.io/${R.repo.split("/")[1]}/`:"";
+  const nRes=items.filter(i=>i.status==="Resolved").length,nDef=items.filter(i=>i.status==="Deferred").length;
+  $("#printnote").textContent=`Printed ${new Date().toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})}. Current version is kept online; item IDs do not change between versions.`
+    +(BRIEF?` For brevity, the ${nRes} resolved and ${nDef} deferred items have been removed from this printed copy. The full list, including those items and their history, remains online${site?" at "+site:""}.`:"");
   [...new Set(items.map(i=>i.contract))].forEach(v=>$("#fc").insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
   TYPE_ORDER.filter(v=>items.some(i=>i.type===v)).forEach(v=>$("#ft").insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
   STATUS_ORDER.forEach(v=>$("#fs").insertAdjacentHTML("beforeend",`<option>${esc(v)}</option>`));
