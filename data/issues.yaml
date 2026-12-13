@@ -111,6 +111,16 @@ impacts:
         - According to URE, the electrician should have been able to pull the wire through the existing conduit instead of digging the trench up again, which would have avoided the damage to the driveway.
         We ask that Schumacher restore the driveway and the disturbed areas at no cost to us, confirm with the Union County Engineer whether a re-inspection is needed, and provide updated dates for the final grade and the driveway. We also ask Schumacher to explain why the wrong wire size was installed, why the trench was re-excavated instead of pulling the wire through the conduit, and to coordinate with URE so the service connection is completed without further damage to the site.
 
+    - title: "Radon vent pipe exits the front roof instead of the rear"
+      related: [SR-61, SR-62]
+      photos: [radon-plan-rear-elevation.jpg]
+      text: |
+        During design, we were clear that nothing should break the front roofline. The front elevation is the home's main architectural feature, including the standing seam metal accent roof the contract calls for on the front elevation (p. 8).
+        - The approved plans drawn from those discussions show the radon vent on the rear roof: the Rear Elevation sheet (permit plan set p. 4, final drawing approved 04/29/26) labels it "RADON VENT" on the back roof plane (plan excerpt below).
+        - The pipe was instead run up through the front of the roof, where it breaks the front roofline.
+        - Moving it after the roof, attic and interior finishes are complete will mean new roof penetrations, patching the existing one, and rerouting pipe through finished space, so this will affect the house long after the open items are closed.
+        We ask that Schumacher explain why the pipe was not installed in the location shown on the plans, and either relocate it to the rear roof as designed, with the front penetration properly patched and sealed, or propose an acceptable alternative in writing.
+
 items:
 
   - id: SR-01
@@ -119,7 +129,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Painting
-    status: In progress
+    status: Deferred
     description: >
       The front and rear porch posts were painted on the night of December 1,
       under a floodlight, with temperatures below 40°F. That is colder than most
@@ -140,15 +150,14 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-01", note: "Posts painted at night under a floodlight, below 40°F; coverage uneven, not accepted" }
-
-
+      - { date: "2026-12-13", note: "Deferred: we will file a first-year warranty claim for refinishing (Homeowner Manual p. 68: exterior paint that peels or deteriorates in the first year). Photos document application below 40°F" }
   - id: SR-02
-    title: "Front entry door: painted below 40°F at night and now bubbling; doorbell missing"
+    title: "Front entry door: painted below 40°F at night and now bubbling"
     area: "Exterior: Front & Porches"
     type: Workmanship
     contract: Schumacher
     trade: Painting
-    status: In progress
+    status: Deferred
     description: >
       The front door was painted black on the night of December 1, under a
       floodlight, with temperatures below 40°F. The finish has already started to
@@ -159,14 +168,14 @@ items:
       and transom when temperatures meet the paint manufacturer's minimum for
       application and curing, with a target date; or (2) provide a credit so we can
       have the door refinished in suitable weather. Please also provide the product
-      used and its minimum application temperature. Install the doorbell.
+      used and its minimum application temperature.
     contract_ref: "p. 8: \"Front door and transom color: Black to match shutters\""
     photos: [SR-02-a.jpg, SR-02-b.jpg, SR-02-c.jpg]
     notes: "The night photo (from our trail camera) shows the crew working under a floodlight; it is shared with SR-01."
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-01", note: "Door painted at night under a floodlight, below 40°F; finish bubbling, not accepted" }
-
+      - { date: "2026-12-13", note: "Deferred: we will file a first-year warranty claim for refinishing (Homeowner Manual p. 68: exterior paint that peels or deteriorates in the first year). Photos document application below 40°F. The missing doorbell moved to SR-71" }
   - id: SR-03
     title: "Window screens: missing throughout"
     area: "Whole House"
@@ -1014,7 +1023,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Gutters / roofing
-    status: Open
+    status: Deferred
     description: >
       The gutter splash guard is installed on the open roof plane, away from the
       corner where the roof meets the sidewall. That corner is where runoff
@@ -1029,7 +1038,7 @@ items:
     photos: [SR-46-a.jpg]
     history:
       - { date: "2026-11-23", note: "Added to report" }
-
+      - { date: "2026-12-13", note: "Deferred: we will handle this ourselves after closing" }
   - id: SR-47
     title: "Junior suite shower and owner's bath soaking tub: drains not connected to plumbing"
     area: "Junior Suite"
@@ -1489,4 +1498,105 @@ items:
     photos: [SR-68-a.jpg]
     history:
       - { date: "2026-12-12", note: "Added to report" }
+
+  - id: SR-69
+    title: "Kitchen: granite counters on either side of the range are different depths"
+    area: "Kitchen"
+    type: Workmanship
+    contract: Schumacher
+    trade: Countertops
+    status: Open
+    description: >
+      The granite counters on the two sides of the range opening do not match.
+      Measured the same way on each side, one counter is about 24-7/8" deep and the
+      other about 25-7/16", a difference of roughly 9/16". The front edges therefore
+      do not line up across the range opening, which is plainly visible at the
+      kitchen's focal point and will leave the range misaligned with one side. The
+      homeowner manual (p. 65) holds countertop seams and backsplash corners to
+      1/16"; a 9/16" mismatch between matching counters at the range is well beyond
+      the level of fit Schumacher sets for its own countertops.
+    correction: >
+      Correct the countertops so both sides of the range opening are the same depth
+      and their front edges align, by re-fabricating or replacing the mis-sized
+      piece. Repair any backsplash, caulk or cabinet finish disturbed by the work.
+      Record the item on the orientation form.
+    contract_ref: "Homeowner Manual p. 65 (Countertops)"
+    photos: [SR-69-a.jpg, SR-69-b.jpg]
+    history:
+      - { date: "2026-12-13", note: "Added to report" }
+
+  - id: SR-70
+    title: "GFI outlets shown on the electrical plans not installed: kitchen, laundry, morning room, owner's bath, basement (10 missing, 1 not verified)"
+    area: "Whole House"
+    type: Not as contracted
+    contract: Schumacher
+    trade: Electrical (Troyer)
+    status: Open
+    description: >
+      The approved electrical plan (DWG 12, final drawing approved 04/29/26) shows 16
+      GFI outlets on the main floor. At the 12/13/26 walkthrough, 9 of those locations
+      did not have a GFI outlet installed: the laundry washer box (M3) and laundry wall
+      (M4), the morning room at the patio door (M5), the kitchen island (M7), four
+      kitchen countertop locations (M8 to M11), and the owner's bath upper vanity
+      (M13). In the basement, the foundation electrical plan (DWG 7) shows 3 GFI
+      outlets: the one on the north wall (B1) is missing, and the one beside the
+      electric furnace (B3) could not be verified. The attached plans mark each
+      location. The plans' electrical notes and the electrical code (NEC 210.8(A))
+      both require GFCI protection for kitchen countertop, laundry, bathroom and
+      unfinished-basement outlets.
+    correction: >
+      Install a GFI outlet at each location shown on the plan. If a location is
+      instead protected by an upstream GFI outlet or a GFCI breaker, confirm that in
+      writing, label the outlet "GFCI protected," and show that it trips with a GFCI
+      tester. Confirm B3 is installed and GFCI-protected. The island location (M7)
+      overlaps SR-28.
+    contract_ref: "Electrical plans DWG 12 and DWG 7 (GFI outlets; electrical notes)"
+    notes: "Separate printout: Smokey_Road_Missing_GFI_SR-70.pdf"
+    photos: [SR-70-a.jpg, SR-70-b.jpg]
+    history:
+      - { date: "2026-12-13", note: "Added to report" }
+
+  - id: SR-71
+    title: "Front entry: doorbell not installed"
+    area: "Exterior: Front & Porches"
+    type: Incomplete
+    contract: Schumacher
+    trade: Electrical (Troyer)
+    status: Open
+    description: >
+      The doorbell button at the front entry and its chime have not been installed.
+      This was first reported on 11/19/26 as part of SR-02 and is now tracked on its
+      own so it stays on the electrician's list.
+    correction: >
+      Install the doorbell button and chime and confirm they work.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-13", note: "Added to report (first reported 11/19/26 under SR-02)" }
+
+  - id: SR-72
+    title: "Owner's hallway floor out of level (basement stairs to owner's suite)"
+    area: "Owner's Suite"
+    type: Defect
+    contract: Schumacher
+    trade: Framing / flooring
+    status: Open
+    description: >
+      The floor of the hallway between the top of the basement stairs and the owner's
+      suite slopes noticeably in both directions. On 12/13/26 a digital level laid on
+      the hallway floor (floor level survey line 22) read 1.0° measured north-south
+      and 0.3° measured east-west at the same spot. The Schumacher Homeowner Manual's
+      Limited Warranty Guidelines for floors (p. 23) state that Schumacher will
+      correct floors that slope more than 1/2" in 20 feet (about 0.12°). Both readings
+      exceed that standard: 0.3° is about 1-1/4" of fall in 20 feet (2-1/2 times the
+      limit), and 1.0° is about 4-1/4" in 20 feet (more than eight times the limit).
+    correction: >
+      Determine the cause (framing, subfloor or flooring installation) and correct the
+      floor to within the manual's standards: no more than 1/2" in 20 feet of slope,
+      and no ridge or dip over 1/4" within 32". Repair or replace any flooring
+      disturbed by the correction. Record the item on the orientation form.
+    contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
+    photos: [SR-72-a.jpg]
+    history:
+      - { date: "2026-12-13", note: "Added to report" }
 

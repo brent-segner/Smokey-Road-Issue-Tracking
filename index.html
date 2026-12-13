@@ -50,6 +50,7 @@
   .s-In-progress{color:var(--prog);background:var(--prog-bg)}
   .s-Resolved{color:var(--done);background:var(--done-bg)}
   .s-Not-correctable{color:var(--nc);background:var(--nc-bg)}
+  .s-Deferred{color:#4a5563;background:#e8ebef}
   .b.troyer{border-color:#c9b37a;background:#fbf6e8;color:#6d5410}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px}
   .field{font-size:14px;margin:0 0 6px}
@@ -147,9 +148,9 @@
 
 <script src="assets/js-yaml.min.js"></script>
 <script>
-const STATUS_ORDER=["Open","Acknowledged","Scheduled","In progress","Resolved","Not correctable"];
+const STATUS_ORDER=["Open","Acknowledged","Scheduled","In progress","Deferred","Resolved","Not correctable"];
 const TYPE_ORDER=["Incomplete","Defect","Workmanship","Damage","Not as contracted"];
-const CLOSED=new Set(["Resolved"]);
+const CLOSED=new Set(["Resolved","Deferred"]);
 let DATA, items=[];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -217,9 +218,9 @@ function render(){
 
 function stats(){
   const n=items.length,by=k=>items.filter(it=>it.status===k).length;
-  const res=by("Resolved"),nc=by("Not correctable"),active=n-res-nc;
+  const res=by("Resolved"),nc=by("Not correctable"),def=by("Deferred"),active=n-res-nc-def;
   const tro=items.filter(it=>it.contract.startsWith("Troyer")).length;
-  $("#stats").innerHTML=[[n,"Total items"],[active,"Awaiting correction"],[res,"Resolved"],[nc,"Not correctable"],[n-tro,"Schumacher contract"],[tro,"Troyer (homeowner)"]]
+  $("#stats").innerHTML=[[n,"Total items"],[active,"Awaiting correction"],[res,"Resolved"],[def,"Deferred"],[nc,"Not correctable"],[n-tro,"Schumacher contract"],[tro,"Troyer (homeowner)"]]
     .map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
 }
 
