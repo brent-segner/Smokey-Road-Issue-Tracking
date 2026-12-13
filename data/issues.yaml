@@ -210,8 +210,7 @@ items:
     photos: [SR-04-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
-
+      - { date: "2026-12-13", note: "Because matching the design-center selection has been a problem for Schumacher, we are working with Sherwin-Williams in Marysville on a cedar stain match, expected to be ready by about December 16-17. We will share the formula with Schumacher once it is ready" }
   - id: SR-05
     title: "Grade and downspouts: water ponds against the foundation"
     area: "Exterior: Rear & Sides"
@@ -1597,6 +1596,29 @@ items:
       disturbed by the correction. Record the item on the orientation form.
     contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
     photos: [SR-72-a.jpg]
+    history:
+      - { date: "2026-12-13", note: "Added to report" }
+
+  - id: SR-73
+    title: "Laundry room door to garage sticks badly; needs adjustment"
+    area: "Garage"
+    type: Workmanship
+    contract: Schumacher
+    trade: Trim / doors
+    status: Open
+    description: >
+      The door between the laundry room and the garage sticks badly. It has to be
+      forced to open and close and does not swing or latch freely. This is the
+      house-to-garage door shown on the plans as a 20-minute fire-rated door, so it
+      needs to close and latch fully on its own.
+    correction: >
+      Adjust or re-hang the door (hinges, strike, jamb or door edge as needed) so it
+      opens, closes and latches freely without rubbing, with even clearances and the
+      weatherstripping intact. Touch up any finish disturbed by the work. The
+      Homeowner Manual (p. 89) states that Schumacher confirms at orientation that all
+      doors are "correctly adjusted" and will make such adjustments.
+    contract_ref: "Homeowner Manual p. 89 (Doors and Locks); plans DWG 11 (20-minute rated door)"
+    photos: []
     history:
       - { date: "2026-12-13", note: "Added to report" }
 
