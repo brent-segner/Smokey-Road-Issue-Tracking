@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-13"
+  last_updated: "2026-12-14"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -273,7 +273,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Doors / trim
-    status: Open
+    status: Deferred
     description: >
       Several solid-core and hollow-core doors appear to be installed in locations
       that do not match the contract.
@@ -284,7 +284,7 @@ items:
     photos: []
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-14", note: "Deferred: we will handle this ourselves after closing" }
   - id: SR-08
     title: "Rear porch ceiling fan: one of two not installed"
     area: "Exterior: Front & Porches"
