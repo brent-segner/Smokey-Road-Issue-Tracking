@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-14"
+  last_updated: "2026-12-15"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -1177,7 +1177,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Finish carpentry
-    status: Open
+    status: Resolved
     description: >
       The coat closet has no shelf or coat rod. Every other closet in the house has
       its shelving and rod installed, so this one appears to have been missed.
@@ -1187,7 +1187,7 @@ items:
     photos: [SR-54-a.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
-
+      - { date: "2026-12-15", note: "Resolved: coat rack installed in the closet" }
   - id: SR-55
     title: "Door from great room to basement and owner's suite: no door stop"
     area: "Great Room & Fireplace"
