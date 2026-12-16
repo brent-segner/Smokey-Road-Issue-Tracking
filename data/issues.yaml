@@ -655,7 +655,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Deferred
     description: >
       The four recessed lights on the rear porch are visibly out of line.
     correction: >
@@ -665,7 +665,7 @@ items:
     photos: [SR-27-a.jpg, SR-27-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Deferred: we acknowledge that Schumacher likely cannot correct the alignment because the beam angles and the ceiling do not line up" }
   - id: SR-28
     title: "Kitchen island: outlet not installed"
     area: "Kitchen"
@@ -690,7 +690,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       Several outlet plates are still missing, and the exterior weatherproof outlets
       shown are unfinished, even though most other plates have been installed.
@@ -701,7 +701,7 @@ items:
     photos: [SR-29-a.jpg, SR-29-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Resolved: all outlets are wired" }
   - id: SR-30
     title: "Basement stairs: cracked and splintered treads"
     area: "Basement"
@@ -726,7 +726,7 @@ items:
     type: Incomplete
     contract: Troyer (homeowner contract)
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The 30-amp circuit for the rear porch heater has not been finished, and the
       wires are exposed in the porch ceiling.
@@ -737,8 +737,7 @@ items:
     photos: [SR-31-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
-
+      - { date: "2026-12-16", note: "Resolved: cover installed over the opening" }
   - id: SR-32
     title: "Motion-sensor flood light: not installed (fixture provided)"
     area: "Exterior: Rear & Sides"
@@ -1320,7 +1319,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: In progress
     description: >
       There is no light fixture over the basement stairs, so the light switch at
       the top of the stairs does not control anything. Right now the only way to
@@ -1336,7 +1335,7 @@ items:
     photos: [SR-60-a.jpg]
     history:
       - { date: "2026-12-10", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "A temporary light was installed to pass inspection. A silver/brushed nickel fixture will be installed on the next visit" }
   - id: SR-61
     title: "Owner's walk-in closet: attic access shown on the final plans was not installed"
     area: "Owner's Suite"
