@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-15"
+  last_updated: "2026-12-16"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -273,7 +273,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Doors / trim
-    status: Deferred
+    status: Resolved
     description: >
       Several solid-core and hollow-core doors appear to be installed in locations
       that do not match the contract.
@@ -285,23 +285,28 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-14", note: "Deferred: we will handle this ourselves after closing" }
+      - { date: "2026-12-16", note: "Resolved: all of the interior doors are solid-core" }
   - id: SR-08
-    title: "Rear porch ceiling fan: one of two not installed"
-    area: "Exterior: Front & Porches"
+    title: "Rear porch ceiling fans: replacements supplied were indoor models; two outdoor fans reordered"
+    area: "Exterior: Rear & Sides"
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: In progress
     description: >
-      One of the two rear porch ceiling fans purchased for the home has not been
-      installed.
+      One of the two rear porch ceiling fans purchased for the home was never
+      installed. The replacement fans that were then supplied were indoor models,
+      not the outdoor fans called for in the contract, so a new order has been placed
+      for two matching outdoor fans.
     correction: >
-      Supply and install the missing fan and confirm proper operation.
+      Install the two matching outdoor-rated Montague fans specified in the contract
+      on the rear porch, and confirm both operate properly. Indoor-rated fans are not
+      acceptable on the covered porch.
     contract_ref: "p. 4: Montague 60\" outdoor ceiling fan ×2, rear porch ($1,218)"
     photos: [SR-08-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Replacement fans supplied were indoor models; Schumacher placed a new order for two matching outdoor fans" }
   - id: SR-09
     title: "Rear roofline: visible dip; damaged fascia"
     area: "Roof"
@@ -667,7 +672,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Deferred
     description: >
       There is no outlet on the outside of the kitchen island. The electrician said
       one would be installed after the cabinets were in place to meet code.
@@ -678,7 +683,7 @@ items:
     photos: []
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Deferred: Schumacher's rules do not allow Troyer to install the island outlet before we take possession, so Troyer will install it after closing. How Schumacher pays Troyer for this contract work is still to be settled" }
   - id: SR-29
     title: "Outlet covers and exterior outlets: missing or unfinished"
     area: "Whole House"
@@ -980,7 +985,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The cabinet under the kitchen sink has a single duplex outlet (labeled
       "Dish"), which is not enough for the garbage disposal, instant hot water
@@ -995,7 +1000,7 @@ items:
     photos: [SR-44-a.jpg]
     history:
       - { date: "2026-11-23", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Resolved: under-sink outlets completed. The dishwasher installer will drill the cord pass-through when the dishwasher is installed" }
   - id: SR-45
     title: "AC condenser: unit sits unevenly on wall-mounted bracket"
     area: "Exterior: Rear & Sides"
@@ -1293,7 +1298,7 @@ items:
     type: Damage
     contract: Schumacher
     trade: Site supervision / electrical
-    status: Open
+    status: Resolved
     description: >
       The boxed interior light fixtures for the house have been sitting outside on
       an uncovered pallet for several days, through rain. The cartons are
@@ -1308,7 +1313,7 @@ items:
     photos: [SR-59-a.jpg, SR-59-b.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Resolved: the light fixtures were inspected and no damage was found" }
   - id: SR-60
     title: "Basement stairway: no light installed; top switch does nothing"
     area: "Basement"
@@ -1530,7 +1535,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The approved electrical plan (DWG 12, final drawing approved 04/29/26) shows 16
       GFI outlets on the main floor. At the 12/13/26 walkthrough, 9 of those locations
@@ -1554,7 +1559,7 @@ items:
     photos: [SR-70-a.jpg, SR-70-b.jpg]
     history:
       - { date: "2026-12-13", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Resolved: the outlets shown as GFI on the plans are protected by upstream GFI devices. We will retest each location with a GFCI tester once permanent power is on" }
   - id: SR-71
     title: "Front entry: doorbell not installed"
     area: "Exterior: Front & Porches"
@@ -1621,4 +1626,3 @@ items:
     photos: []
     history:
       - { date: "2026-12-13", note: "Added to report" }
-
