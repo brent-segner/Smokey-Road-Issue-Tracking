@@ -1534,7 +1534,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Resolved
+    status: In progress
     description: >
       The approved electrical plan (DWG 12, final drawing approved 04/29/26) shows 16
       GFI outlets on the main floor. At the 12/13/26 walkthrough, 9 of those locations
@@ -1559,6 +1559,7 @@ items:
     history:
       - { date: "2026-12-13", note: "Added to report" }
       - { date: "2026-12-16", note: "Resolved: the outlets shown as GFI on the plans are protected by upstream GFI devices. We will retest each location with a GFCI tester once permanent power is on" }
+      - { date: "2026-12-16", note: "Reopened: only the basement GFI on the north wall (B1) is still missing" }
   - id: SR-71
     title: "Front entry: doorbell not installed"
     area: "Exterior: Front & Porches"
