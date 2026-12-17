@@ -891,7 +891,7 @@ items:
     type: Incomplete
     contract: Troyer (homeowner contract)
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The porch outlets and under-counter lights still need to be wired in. This may be work in progress, but it is listed so it can be
       finished on the same return visit.
@@ -902,8 +902,7 @@ items:
     history:
       - { date: "2026-11-18", note: "Raised with Troyer by email" }
       - { date: "2026-11-19", note: "Added to report" }
-
-
+      - { date: "2026-12-16", note: "Resolved" }
   - id: SR-41
     title: "Floor outlets (2): paid for, not installed"
     area: "Great Room & Fireplace"
@@ -930,7 +929,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Framing (independent contractor, pending Schumacher approval)
-    status: Open
+    status: Resolved
     description: |
       On September 8 we asked Hollie Curry, Steven Price, Steve Troyer, and Jessica Moore for help making sure we can install a MantelMount MM815 motorized drop-down TV mount with the RB100 recess box after closing. The mount arm folds back into a pocket in the wall so the TV sits nearly flush when raised. This needs three rough-in items, all before the stone goes on:
       1. A framed opening 7.4" W × 28.2" H × 3.7" D, centered on the fireplace above the mantel. Exact height is set from the TV's lower VESA holes, roughly 8" above the mantel; we will confirm it against MantelMount's guide before any cutting.
@@ -957,7 +956,7 @@ items:
       - { date: "2026-09-08", note: "Requested from Hollie Curry, Steven Price, Steve Troyer, and Jessica Moore" }
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-11-26", note: "Homeowners request that Schumacher and Troyer not perform the framing; asked for a Schumacher-approved contractor to hire independently" }
-
+      - { date: "2026-12-16", note: "Resolved" }
   - id: SR-43
     title: "Septic alarm: not installed or mounted"
     area: "Exterior: Rear & Sides"
