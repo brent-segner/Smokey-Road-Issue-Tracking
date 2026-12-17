@@ -629,7 +629,7 @@ items:
     type: Not as contracted
     contract: Troyer (homeowner contract)
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The TV outlet above the fireplace was supposed to be a recessed box with four
       outlets, enough for the TV, the sound bar, and the motorized mantel mount
@@ -648,7 +648,7 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-11-26", note: "Homeowners still request that Troyer complete this item, since it was paid for and the wrong box was installed; location to be coordinated with SR-42" }
-
+      - { date: "2026-12-16", note: "Resolved" }
   - id: SR-27
     title: "Rear porch recessed lights: not aligned"
     area: "Exterior: Front & Porches"
@@ -744,7 +744,7 @@ items:
     type: Incomplete
     contract: Troyer (homeowner contract)
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The motion-sensor flood light has not been installed, even though the
       homeowners provided the fixture.
@@ -754,7 +754,7 @@ items:
     photos: [SR-32-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-16", note: "Resolved" }
   - id: SR-33
     title: "Quarter round: ends left raw and unstained"
     area: "Whole House"
