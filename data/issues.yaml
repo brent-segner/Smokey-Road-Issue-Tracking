@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-16"
+  last_updated: "2026-12-17"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -301,12 +301,14 @@ items:
     correction: >
       Install the two matching outdoor-rated Montague fans specified in the contract
       on the rear porch, and confirm both operate properly. Indoor-rated fans are not
-      acceptable on the covered porch.
+      acceptable on the covered porch. Because the Montague fan is no longer
+      available, we have asked Schumacher to remove one fan and issue a credit.
     contract_ref: "p. 4: Montague 60\" outdoor ceiling fan ×2, rear porch ($1,218)"
     photos: [SR-08-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-16", note: "Replacement fans supplied were indoor models; Schumacher placed a new order for two matching outdoor fans" }
+      - { date: "2026-12-17", note: "Because the Montague fan is not available, we asked Schumacher to remove one of the fans and issue a credit" }
   - id: SR-09
     title: "Rear roofline: visible dip; damaged fascia"
     area: "Roof"
@@ -414,8 +416,11 @@ items:
       around the fireplace and below the picture window. At the fireplace, one side
       has a triple switch and the other has a double and a single.
     correction: >
-      Align plates consistently. Reconfigure the fireplace controls to two
-      triple-switch plates, as requested, with correct circuit labeling and function.
+      On the right side of the fireplace, replace the two uneven boxes with a single
+      3-gang box set as evenly and symmetrically as possible with the 3-gang box on
+      the left side. Make the switches under the picture window even with each other
+      (the method is the electrician's call). Align the remaining plates consistently,
+      with correct circuit labeling and function.
     contract_ref: ""
     photos: [SR-14-a.jpg, SR-14-b.jpg, SR-14-c.jpg, SR-14-d.jpg, SR-14-e.jpg]
     history:
@@ -445,7 +450,7 @@ items:
     area: "Kitchen"
     type: Workmanship
     contract: Schumacher
-    trade: Electrical (Troyer) / drywall
+    trade: Drywall
     status: Open
     description: >
       The box and framing around the center pendant over the island look unfinished
@@ -457,7 +462,7 @@ items:
     photos: [SR-16-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-17", note: "Moved to the drywallers' scope and removed from Troyer's list" }
   - id: SR-18
     title: "Granite countertops: gaps at walls beside refrigerator"
     area: "Kitchen"
@@ -488,13 +493,13 @@ items:
       The cover over the Great Room ceiling fan rough-in is missing, and the
       surrounding box is unfinished.
     correction: >
-      Finish the box, install the correct cover, and make sure the wiring is safely
+      Finish the box, install the correct white cover (the gray cover installed does not match), and make sure the wiring is safely
       enclosed.
     contract_ref: ""
     photos: [SR-19-a.jpg, SR-19-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-17", note: "Remaining: replace the gray cover with a white cover" }
   - id: SR-20
     title: "Owner's closet: drywall patch not yet painted"
     area: "Owner's Suite"
@@ -834,15 +839,13 @@ items:
       plug were installed instead, which limits charging to about 32 amps instead
       of 48. The homeowners will mount the charger themselves.
     correction: >
-      Install a 60-amp breaker and run the sheathed cable called for in Tesla's
-      installation guidelines to the charger location, with enough length to make
-      the connection.
+      Replace the 50-amp breaker with a 60-amp breaker, provided the installed wire is
+      rated for 60 amps. The homeowners will hardwire the charger themselves later.
     contract_ref: "Troyer agreement (homeowner-paid)"
     photos: [SR-37-a.jpg, SR-37-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
-
+      - { date: "2026-12-17", note: "Remaining: replace the 50-amp breaker with a 60-amp breaker" }
   - id: SR-38
     title: "Basement finish area: wet bar rough-in and steel beam no longer usable as planned"
     area: "Basement"
@@ -914,8 +917,9 @@ items:
       Two floor outlets have been paid for but not installed. The homeowners want
       to be on site to show the crew exactly where they go.
     correction: >
-      Schedule the return visit in advance so the homeowners can mark the outlet
-      locations, then install the outlets.
+      Run the cable from the basement panel across the basement ceiling to the living
+      room area, left unconnected at the panel and with extra length. The homeowners
+      will install the floor outlets themselves later.
     contract_ref: "Troyer agreement (homeowner-paid)"
     photos: []
     notes: "Location to be marked by homeowners on site."
@@ -1347,9 +1351,12 @@ items:
       22-1/2" x 32"", in the ceiling of the owner's walk-in closet. No attic access was installed
       there. The plan excerpt is attached.
     correction: >
-      Frame and install the 22-1/2" x 32" attic access in the owner's walk-in
-      closet ceiling as shown on the final plans, with a finished, insulated and
-      weatherstripped hatch, and patch and paint the surrounding ceiling.
+      Frame and install the 22-1/2" x 32" attic access in the owner's walk-in closet
+      ceiling as shown on the final plans, with a finished, insulated and
+      weatherstripped hatch, and patch and paint the surrounding ceiling. Once there
+      is access, confirm that the attic outlet and the switched light for the future
+      radon fan (contract radon rough-in; foundation plan DWG 6 radon notes) are
+      installed.
     contract_ref: "Final CAD plans: Owner's suite W.I.C., attic access rough opening 22-1/2\" x 32\""
     photos: [SR-61-a.jpg]
     history:
@@ -1425,7 +1432,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The outlet inside the Bedroom 3 closet is installed at an angle, and a plug
       cannot be inserted into the bottom receptacle, so the device may be
@@ -1438,7 +1445,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-11", note: "Added to report" }
-
+      - { date: "2026-12-17", note: "Resolved" }
   - id: SR-66
     title: "Basement floor: concrete left on the slab from the glass block window replacement"
     area: "Basement"
@@ -1533,7 +1540,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: In progress
+    status: Resolved
     description: >
       The approved electrical plan (DWG 12, final drawing approved 04/29/26) shows 16
       GFI outlets on the main floor. At the 12/13/26 walkthrough, 9 of those locations
@@ -1559,13 +1566,14 @@ items:
       - { date: "2026-12-13", note: "Added to report" }
       - { date: "2026-12-16", note: "Resolved: the outlets shown as GFI on the plans are protected by upstream GFI devices. We will retest each location with a GFCI tester once permanent power is on" }
       - { date: "2026-12-16", note: "Reopened: only the basement GFI on the north wall (B1) is still missing" }
+      - { date: "2026-12-17", note: "Resolved: basement GFI installed" }
   - id: SR-71
     title: "Front entry: doorbell not installed"
     area: "Exterior: Front & Porches"
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The doorbell button at the front entry and its chime have not been installed.
       This was first reported on 11/19/26 as part of SR-02 and is now tracked on its
@@ -1576,7 +1584,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-13", note: "Added to report (first reported 11/19/26 under SR-02)" }
-
+      - { date: "2026-12-16", note: "Resolved: doorbell installed" }
   - id: SR-72
     title: "Owner's hallway floor out of level (basement stairs to owner's suite)"
     area: "Owner's Suite"
