@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-17"
+  last_updated: "2026-12-18"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -120,6 +120,14 @@ impacts:
         - The pipe was instead run up through the front of the roof, where it breaks the front roofline.
         - Moving it after the roof, attic and interior finishes are complete will mean new roof penetrations, patching the existing one, and rerouting pipe through finished space, so this will affect the house long after the open items are closed.
         We ask that Schumacher explain why the pipe was not installed in the location shown on the plans, and either relocate it to the rear roof as designed, with the front penetration properly patched and sealed, or propose an acceptable alternative in writing.
+
+    - title: "Flooring installed without the manufacturer's acclimation and temperature conditions"
+      related: [SR-06]
+      text: |
+        The manufacturers of the laminate and LVT require the rooms and materials to be held within a set temperature range before installation (24 to 72 hours), during installation, and for at least 48 hours afterward. The flooring appears to have been installed without an adequate acclimation period, and doors and windows were repeatedly left open during the heating season.
+        - Problems from poor acclimation, such as gapping, peaking or separation at the seams, often show up over the first heating and cooling seasons rather than right away.
+        - The Homeowner Manual covers vinyl seams over 1/16" and other floor defects during the one-year warranty (p. 46).
+        We will monitor the floors through the first year and file any warranty claims in writing. We still ask Schumacher to provide the installation dates and the temperature conditions during installation.
 
 items:
 
@@ -245,7 +253,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Flooring
-    status: Open
+    status: Deferred
     description: >
       The contract calls for Level 2 laminate (Restoration Collection, SC8630 Regent
       Natural) in place of the included LVT in the main living areas and dining room,
@@ -266,7 +274,7 @@ items:
     notes: "No photos; condition not visible in a photo."
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-18", note: "Deferred: moved to the long-term concerns section to watch for gapping, peaking or separation during the first-year warranty" }
   - id: SR-07
     title: "Interior doors: solid-core and hollow-core in wrong locations"
     area: "Whole House"
@@ -287,7 +295,7 @@ items:
       - { date: "2026-12-14", note: "Deferred: we will handle this ourselves after closing" }
       - { date: "2026-12-16", note: "Resolved: all of the interior doors are solid-core" }
   - id: SR-08
-    title: "Rear porch ceiling fans: replacements supplied were indoor models; two outdoor fans reordered"
+    title: "Rear porch ceiling fans: Montague no longer available; requested removal of one fan and a credit"
     area: "Exterior: Rear & Sides"
     type: Incomplete
     contract: Schumacher
@@ -295,14 +303,12 @@ items:
     status: In progress
     description: >
       One of the two rear porch ceiling fans purchased for the home was never
-      installed. The replacement fans that were then supplied were indoor models,
-      not the outdoor fans called for in the contract, so a new order has been placed
-      for two matching outdoor fans.
+      installed, and the replacement fans supplied were indoor models. Because the
+      Montague fan specified in the contract is no longer available, we have asked
+      Schumacher to remove one of the fans and apply a credit.
     correction: >
-      Install the two matching outdoor-rated Montague fans specified in the contract
-      on the rear porch, and confirm both operate properly. Indoor-rated fans are not
-      acceptable on the covered porch. Because the Montague fan is no longer
-      available, we have asked Schumacher to remove one fan and issue a credit.
+      Remove one fan and apply a credit for it, confirmed in writing. Confirm the
+      remaining porch fan is outdoor-rated and operates properly.
     contract_ref: "p. 4: Montague 60\" outdoor ceiling fan ×2, rear porch ($1,218)"
     photos: [SR-08-a.jpg]
     history:
@@ -310,24 +316,22 @@ items:
       - { date: "2026-12-16", note: "Replacement fans supplied were indoor models; Schumacher placed a new order for two matching outdoor fans" }
       - { date: "2026-12-17", note: "Because the Montague fan is not available, we asked Schumacher to remove one of the fans and issue a credit" }
   - id: SR-09
-    title: "Rear roofline: visible dip; damaged fascia"
+    title: "Rear roofline: damaged fascia"
     area: "Roof"
     type: Defect
     contract: Schumacher
     trade: Framing / roofing
     status: Open
     description: >
-      A noticeable dip appears in the roofline when viewed from the rear of the
-      house. The fascia along the roofline also has visible damage.
+      The fascia along the rear roofline has visible damage. A dip that appears in the
+      roofline from the rear may be an optical illusion; we will check it again after
+      taking possession.
     correction: >
-      Have a qualified framing or roofing professional inspect the area to determine
-      whether framing, roof structure, or roofing installation is involved. Provide
-      written findings and correct any deficiency. Replace the damaged fascia.
+      Repair or replace the damaged fascia so it matches the surrounding fascia.
     contract_ref: ""
     photos: [SR-09-a.jpg, SR-09-b.jpg, SR-09-c.jpg, SR-09-d.jpg, SR-09-e.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
   - id: SR-10
     title: "PVC pipe in front of rear basement window"
     area: "Exterior: Rear & Sides"
@@ -348,7 +352,7 @@ items:
       - { date: "2026-11-19", note: "Added to report" }
 
   - id: SR-11
-    title: "Sump pump discharge: pipe ends next to the house"
+    title: "Sump pump discharge: pipe sticks out about three feet from the house"
     area: "Exterior: Rear & Sides"
     type: Incomplete
     contract: Schumacher
@@ -358,13 +362,13 @@ items:
       The sump pump discharge pipe sticks out about three feet from the house and
       does not drain to any destination.
     correction: >
-      Complete the discharge route so water is carried away from the foundation and
-      does not pool or flow back toward the house.
+      Shorten the sump pump discharge pipe so it no longer sticks out about three feet
+      from the side of the house, while still directing water away from the
+      foundation.
     contract_ref: ""
     photos: [SR-11-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
   - id: SR-12
     title: "Porch concrete forms: shims left in place, area not cleaned up"
     area: "Exterior: Front & Porches"
@@ -387,23 +391,25 @@ items:
       - { date: "2026-12-10", note: "Wood forms removed; shims still in place and area not cleaned up" }
 
   - id: SR-13
-    title: "Owner's bath floor register: does not fit opening"
+    title: "Owner's bath floor register: does not sit level; round duct obstructs the cover"
     area: "Owner's Suite"
     type: Workmanship
     contract: Schumacher
     trade: HVAC / flooring
     status: Open
     description: >
-      The floor register in the toilet area does not fit the floor opening and sits
-      unevenly above the finished floor.
+      The floor register in the toilet area does not sit level with the finished
+      floor. The round ductwork below the opening is not fully transitioned to the
+      rectangular boot, so the duct rises into the opening and blocks the register
+      cover from seating flat.
     correction: >
-      Correct the opening or provide a properly sized register so it sits flush and
-      secure without damaging the flooring.
+      Correct the duct transition or boot below the opening so it clears the
+      register, then reinstall the register so it sits flush, level and secure
+      without damaging the flooring.
     contract_ref: ""
-    photos: [SR-13-a.jpg]
+    photos: [SR-13-a.jpg, SR-13-b.jpg, SR-13-c.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
   - id: SR-14
     title: "Outlets and switches: uneven heights and mismatched plates"
     area: "Great Room & Fireplace"
@@ -566,7 +572,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Garage door
-    status: Open
+    status: Resolved
     description: >
       The gap around the garage door is large enough to fit part of a hand. From
       outside, there are visible gaps at both the top and bottom of the door, and
@@ -591,7 +597,7 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-02", note: "Weatherstripping added; door still mounted improperly with large gaps, not accepted" }
-
+      - { date: "2026-12-18", note: "Closed" }
   - id: SR-24
     title: "Siding: hole at corner near garage"
     area: "Garage"
@@ -656,7 +662,7 @@ items:
       - { date: "2026-12-16", note: "Resolved" }
   - id: SR-27
     title: "Rear porch recessed lights: not aligned"
-    area: "Exterior: Front & Porches"
+    area: "Exterior: Rear & Sides"
     type: Workmanship
     contract: Schumacher
     trade: Electrical (Troyer)
@@ -1148,14 +1154,13 @@ items:
       stairs. The metal fitting has scratched and marked the finished molding,
       leaving white scuffs through the stain.
     correction: >
-      Reroute and support the propane hose so no fittings rest on finished
-      surfaces. Repair or replace the damaged trim and match the stain to the
-      surrounding molding.
+      Sand and restain the marked trim to match the surrounding molding. If the
+      fitting gouged the wood too deeply to sand out, replace the damaged piece and
+      stain it to match.
     contract_ref: ""
     photos: [SR-52-a.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
-
   - id: SR-53
     title: "Mud room door to garage: trim stain on the white door and jamb"
     area: "Garage"
@@ -1241,32 +1246,28 @@ items:
       - { date: "2026-12-05", note: "Added to report" }
 
   - id: SR-57
-    title: "Birds trapped inside the house: droppings on windows, new carpet, and stained sills"
+    title: "Bird droppings throughout the house: include in final cleaning"
     area: "Whole House"
     type: Damage
     contract: Schumacher
     trade: Site supervision / cleaning
     status: Open
     description: >
-      When we arrived on December 5, several birds were trapped inside the house,
-      on the first floor and in the basement. They have left droppings on the
-      windows and trim, the walls, the brand-new carpet, and the newly stained
-      window sills. We were able to get the birds out of the first floor but not
-      out of the basement, where they are still inside. They appear to be getting
-      in through the open basement window, and the door to the basement had been
-      left open, letting them into the main floor. We closed the basement door.
-
-      The last photo is a still from our video of the birds flying around inside a
-      first-floor room; the website can only show still images. We are happy to
-      forward the videos if needed.
+      In early December, birds got into the house through the open basement window,
+      and an open basement door let them reach the main floor. They left droppings on
+      the windows, trim, walls, the new carpet, and the newly stained window sills. We
+      removed the birds we could reach and closed the basement door. The last photo is
+      a still from our video of the birds inside a first-floor room; we can forward
+      the videos if needed.
     correction: >
-      Remove the remaining birds from the basement and close or secure the
-      opening they are using to get in. Keep exterior doors and windows closed
-      when no one is working. Professionally clean and sanitize every affected
-      surface (bird droppings can carry harmful bacteria and fungi), including the
-      carpet, walls, windows, and trim. Refinish any stained sills or trim where
-      the droppings have marked the finish.
-    contract_ref: ""
+      As part of the final cleaning Schumacher performs before orientation (Homeowner
+      Manual p. 13), remove all bird droppings and residue from every affected
+      surface: windows and glass, window sills and trim, walls, and the carpet. Clean
+      the carpet with a method suitable for the new carpet so no spots remain. Make
+      sure the basement window and door are closed and no birds remain inside. If any
+      mark on the stained sills or the carpet will not clean up, note it on the
+      orientation form for touch-up.
+    contract_ref: "Homeowner Manual p. 13 (final cleaning); Contract ¶28 (Schumacher has possession until completion)"
     photos: [SR-57-a.jpg, SR-57-b.jpg, SR-57-c.jpg, SR-57-d.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
@@ -1633,3 +1634,24 @@ items:
     photos: []
     history:
       - { date: "2026-12-13", note: "Added to report" }
+
+  - id: SR-74
+    title: "Kitchen island center pendant: glass shade cracked"
+    area: "Kitchen"
+    type: Damage
+    contract: Schumacher
+    trade: Lighting / Electrical
+    status: Open
+    description: >
+      The clear glass cylinder shade on the hanging pendant at the center of the
+      kitchen island has a crack running around the shade just above its bottom
+      edge (visible as a line in the glass in both photos).
+    correction: >
+      Have the lighting distributor supply a replacement glass shade (or a complete
+      matching fixture if the shade is not sold separately) and install it so all
+      three island pendants match. Record the item on the orientation form.
+    contract_ref: "Contract p. 16 (Included Lighting: island pendants)"
+    photos: [SR-74-a.jpg, SR-74-b.jpg]
+    history:
+      - { date: "2026-12-17", note: "Added to report" }
+
