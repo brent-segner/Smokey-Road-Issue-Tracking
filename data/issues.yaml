@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-18"
+  last_updated: "2026-12-19"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -666,35 +666,40 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Deferred
+    status: Open
     description: >
       The four recessed lights on the rear porch are visibly out of line.
     correction: >
-      Measure consistently and align the fixtures before treating the installation
-      as complete.
+      Have Troyer realign the four recessed lights so they sit in a straight, evenly
+      spaced line. Once the lights are aligned, replace the fascia disturbed by the
+      work so it matches the surrounding finish.
     contract_ref: "p. 4: Recessed light with white trim ×4 ($708)"
     photos: [SR-27-a.jpg, SR-27-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-16", note: "Deferred: we acknowledge that Schumacher likely cannot correct the alignment because the beam angles and the ceiling do not line up" }
+      - { date: "2026-12-19", note: "Reopened: Troyer to realign the lights, then the fascia to be replaced" }
+
   - id: SR-28
     title: "Kitchen island: outlet not installed"
     area: "Kitchen"
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Deferred
+    status: Open
     description: >
       There is no outlet on the outside of the kitchen island. The electrician said
       one would be installed after the cabinets were in place to meet code.
     correction: >
-      Confirm the code and contract requirements and install the outlet in an
-      accessible location.
+      After the final electrical inspection, have Troyer install the island outlet in
+      an accessible location that meets code and the contract.
     contract_ref: ""
     photos: []
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-16", note: "Deferred: Schumacher's rules do not allow Troyer to install the island outlet before we take possession, so Troyer will install it after closing. How Schumacher pays Troyer for this contract work is still to be settled" }
+      - { date: "2026-12-19", note: "Reopened: we will work with Troyer to install the outlet after the final electrical inspection" }
+
   - id: SR-29
     title: "Outlet covers and exterior outlets: missing or unfinished"
     area: "Whole House"
@@ -1162,22 +1167,22 @@ items:
     history:
       - { date: "2026-11-29", note: "Added to report" }
   - id: SR-53
-    title: "Mud room door to garage: trim stain on the white door and jamb"
+    title: "Garage service door: trim stain on the white door and jamb"
     area: "Garage"
     type: Workmanship
     contract: Schumacher
     trade: Painting
     status: Open
     description: >
-      The door was not taken down or masked before the casing was stained. Brown
+      The garage service door was not taken down or masked before the casing was
+      stained. Brown
       stain is brushed onto the white door slab along the top and hinge-side
       edges, there are drips and smears of white paint or filler on the door face,
       and the jamb and hinge edge are smudged.
     correction: >
       Add this door to the painters' touch-up list: clean or sand off the stain,
-      drips, and smears, and repaint the door slab and jamb so they match the other
-      interior doors. Remove or mask doors before staining trim on any remaining
-      openings.
+      drips, and smears, and repaint the door slab and jamb to a clean, uniform
+      finish. Remove or mask doors before staining trim on any remaining openings.
     contract_ref: ""
     photos: [SR-53-a.jpg, SR-53-b.jpg]
     history:
@@ -1265,8 +1270,8 @@ items:
       surface: windows and glass, window sills and trim, walls, and the carpet. Clean
       the carpet with a method suitable for the new carpet so no spots remain. Make
       sure the basement window and door are closed and no birds remain inside. If any
-      mark on the stained sills or the carpet will not clean up, note it on the
-      orientation form for touch-up.
+      mark on the stained sills or the carpet will not clean up, touch up or repair
+      it before the final walkthrough.
     contract_ref: "Homeowner Manual p. 13 (final cleaning); Contract ¶28 (Schumacher has possession until completion)"
     photos: [SR-57-a.jpg, SR-57-b.jpg, SR-57-c.jpg, SR-57-d.jpg]
     history:
@@ -1529,7 +1534,7 @@ items:
       Correct the countertops so both sides of the range opening are the same depth
       and their front edges align, by re-fabricating or replacing the mis-sized
       piece. Repair any backsplash, caulk or cabinet finish disturbed by the work.
-      Record the item on the orientation form.
+      Complete this correction before the final walkthrough.
     contract_ref: "Homeowner Manual p. 65 (Countertops)"
     photos: [SR-69-a.jpg, SR-69-b.jpg]
     history:
@@ -1606,7 +1611,8 @@ items:
       Determine the cause (framing, subfloor or flooring installation) and correct the
       floor to within the manual's standards: no more than 1/2" in 20 feet of slope,
       and no ridge or dip over 1/4" within 32". Repair or replace any flooring
-      disturbed by the correction. Record the item on the orientation form.
+      disturbed by the correction. Complete this correction before the final
+      walkthrough.
     contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
     photos: [SR-72-a.jpg]
     history:
@@ -1649,7 +1655,7 @@ items:
     correction: >
       Have the lighting distributor supply a replacement glass shade (or a complete
       matching fixture if the shade is not sold separately) and install it so all
-      three island pendants match. Record the item on the orientation form.
+      three island pendants match.
     contract_ref: "Contract p. 16 (Included Lighting: island pendants)"
     photos: [SR-74-a.jpg, SR-74-b.jpg]
     history:
