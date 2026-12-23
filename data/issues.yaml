@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-19"
+  last_updated: "2026-12-22"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -121,11 +121,12 @@ impacts:
         We ask that Schumacher explain why the pipe was not installed in the location shown on the plans, and either relocate it to the rear roof as designed, with the front penetration properly patched and sealed, or propose an acceptable alternative in writing.
 
     - title: "Flooring installed without the manufacturer's acclimation and temperature conditions"
-      related: [SR-06]
+      related: [SR-06, SR-72, SR-75, SR-76]
       text: |
         The manufacturers of the laminate and LVT require the rooms and materials to be held within a set temperature range before installation (24 to 72 hours), during installation, and for at least 48 hours afterward. The flooring appears to have been installed without an adequate acclimation period, and doors and windows were repeatedly left open during the heating season.
         - Problems from poor acclimation, such as gapping, peaking or separation at the seams, often show up over the first heating and cooling seasons rather than right away.
         - The Homeowner Manual covers vinyl seams over 1/16" and other floor defects during the one-year warranty (p. 46).
+        The out-of-level floors in the owner's hallway, owner's bath and great room (SR-72, SR-75, SR-76) are a separate problem: a slope measured over several feet points to the subfloor or framing, while poor acclimation typically shows up as gaps or peaks at the seams. The subfloor inspection requested in those items should help show how much of the unevenness comes from each cause.
         We will monitor the floors through the first year and file any warranty claims in writing. We still ask Schumacher to provide the installation dates and the temperature conditions during installation.
 
 items:
@@ -189,7 +190,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Windows
-    status: Open
+    status: Resolved
     description: >
       Screens are missing from the windows throughout the home.
     correction: >
@@ -199,6 +200,7 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-11-26", note: "Screens confirmed on site in the garage; open until installed and fit is verified" }
+      - { date: "2026-12-22", note: "Closed: screens installed" }
 
   - id: SR-04
     title: "Fireplace mantel: stain not applied"
@@ -210,41 +212,50 @@ items:
     description: >
       The rough-sawn cedar mantel has not been stained the color specified in the
       contract. It was agreed that the mantel stain would match the trim stain.
+      Because Schumacher had trouble matching the stain, we had Sherwin-Williams in
+      Marysville match the trim color and paid for a sample, which we left on the
+      mantel for Schumacher's use.
     correction: >
-      Stain the mantel to match the trim, confirming the color before finishing, and protect the adjacent stone,
-      walls, and flooring.
+      Stain the mantel to match the trim, using the matched Sherwin-Williams sample on
+      the mantel or another color we approve before finishing, and protect the
+      adjacent stone, walls, and flooring.
     contract_ref: "p. 3: \"Fireplace finish: Natural stain Husk blend (stair stain sample)\""
     photos: [SR-04-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-13", note: "Because matching the design-center selection has been a problem for Schumacher, we are working with Sherwin-Williams in Marysville on a cedar stain match, expected to be ready by about December 16-17. We will share the formula with Schumacher once it is ready" }
+
   - id: SR-05
     title: "Grade and downspouts: water ponds against the foundation"
     area: "Exterior: Rear & Sides"
     type: Incomplete
     contract: Schumacher
     trade: Grading / site drainage
-    status: Open
-    description: |
-      After rain on November 26, water was ponding against the foundation wall at every downspout location. The ground around the house is flat or slopes toward the foundation, so water spreads along the wall instead of draining away.
-
-      The Residential Code of Ohio (R401.3) requires lots to be graded so surface water drains away from the foundation, with the grade falling at least 6 inches within the first 10 feet.
-
-      We understand the downspout extensions are outside the contract and will install them ourselves after closing. Extensions alone will not solve this if the grade still slopes toward the house.
+    status: Deferred
+    description: >
+      After rain on November 26, water was ponding against the foundation wall at
+      every downspout location. The ground around the house is flat or slopes toward
+      the foundation, so water spreads along the wall instead of draining away. The
+      Residential Code of Ohio (R401.3) requires lots to be graded so surface water
+      drains away from the foundation, with the grade falling at least 6 inches within
+      the first 10 feet. On 12/21/26 Schumacher did a final grade, but it used only
+      the soil already around the house. No fill was brought in, so the grade is
+      expected to settle back toward the foundation within a few months. We understand
+      the downspout extensions are outside the contract and will install them
+      ourselves after closing; extensions alone will not solve this if the grade
+      slopes toward the house.
     correction: >
-      Complete the final grade so the ground slopes away from the foundation on all
-      sides, meeting R401.3. Until the final grade is done, place splash blocks at
-      each downspout to keep water off the foundation. Confirm the date for the final
-      grade and how much of the Additional Grading Allowance has been used. This
-      item stays open until the finished grade is confirmed to drain water away
-      from the foundation.
+      Regrade in the spring, bringing in fill as needed so the ground slopes away from
+      the foundation on all sides and meets R401.3. Confirm how much of the Additional
+      Grading Allowance has been used.
     contract_ref: "p. 7: Included Soffits, Fascia and Downspouts; p. 23: Additional Grading Allowance ($2,000)"
     photos: [SR-05-b.jpg, SR-05-c.jpg, SR-05-d.jpg, SR-05-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-11-25", note: "Steven Price: downspout extensions are homeowner responsibility" }
       - { date: "2026-11-26", note: "Water ponding at every downspout after rain; item expanded to cover grading; photos added" }
-
+      - { date: "2026-12-21", note: "Closed: final grading completed" }
+      - { date: "2026-12-22", note: "Deferred: the 12/21 final grade used only existing soil with no added fill, so the ponding is expected to return; the house will need to be regraded in the spring" }
 
   - id: SR-06
     title: "Flooring: installed without required temperature control and acclimation"
@@ -304,16 +315,21 @@ items:
       One of the two rear porch ceiling fans purchased for the home was never
       installed, and the replacement fans supplied were indoor models. Because the
       Montague fan specified in the contract is no longer available, we have asked
-      Schumacher to remove one of the fans and apply a credit.
+      Schumacher to remove one of the fans and apply a credit. The substitute fans
+      proposed are 52" with no light and retail for about $115, while the contracted
+      Montague is a 60" fan that retails for about $500.
     correction: >
-      Remove one fan and apply a credit for it, confirmed in writing. Confirm the
-      remaining porch fan is outdoor-rated and operates properly.
+      Remove one fan and apply a credit for it, confirmed in writing. The credit
+      should reflect the value of the contracted Montague fan (about $500 retail), not
+      the lower-priced substitute. Confirm the remaining porch fan is outdoor-rated
+      and operates properly.
     contract_ref: "p. 4: Montague 60\" outdoor ceiling fan ×2, rear porch ($1,218)"
     photos: [SR-08-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-16", note: "Replacement fans supplied were indoor models; Schumacher placed a new order for two matching outdoor fans" }
       - { date: "2026-12-17", note: "Because the Montague fan is not available, we asked Schumacher to remove one of the fans and issue a credit" }
+
   - id: SR-09
     title: "Rear roofline: damaged fascia"
     area: "Roof"
@@ -356,7 +372,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Plumbing / site drainage
-    status: Open
+    status: Resolved
     description: >
       The sump pump discharge pipe sticks out about three feet from the house and
       does not drain to any destination.
@@ -368,6 +384,8 @@ items:
     photos: [SR-11-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-22", note: "Closed: we will shorten the discharge pipe ourselves after possession" }
+
   - id: SR-12
     title: "Porch concrete forms: shims left in place, area not cleaned up"
     area: "Exterior: Front & Porches"
@@ -400,13 +418,17 @@ items:
       The floor register in the toilet area does not sit level with the finished
       floor. The round ductwork below the opening is not fully transitioned to the
       rectangular boot, so the duct rises into the opening and blocks the register
-      cover from seating flat.
+      cover from seating flat. With the register removed, the edges of the boot are
+      bent and bunched up around the opening instead of lying flat against the
+      subfloor, the subfloor edges are rough and exposed, and a loose screw is lying
+      inside the duct.
     correction: >
-      Correct the duct transition or boot below the opening so it clears the
-      register, then reinstall the register so it sits flush, level and secure
-      without damaging the flooring.
+      Correct the duct transition and boot below the opening so the boot sits flat and
+      clears the register. Remove the loose screw and any debris from the duct. Then
+      reinstall the register so it sits flush, level and secure without damaging the
+      flooring.
     contract_ref: ""
-    photos: [SR-13-a.jpg, SR-13-b.jpg, SR-13-c.jpg]
+    photos: [SR-13-a.jpg, SR-13-b.jpg, SR-13-c.jpg, SR-13-d.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
   - id: SR-14
@@ -723,7 +745,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Framing / carpentry
-    status: Open
+    status: Resolved
     description: >
       Basement stair treads are cracked and splintered. Close-up photos show long
       splits running along the length of the boards, with splinters lifting from
@@ -734,6 +756,7 @@ items:
     photos: [SR-30-a.jpg, SR-30-b.jpg, SR-30-c.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-22", note: "Closed: stairs replaced" }
 
   - id: SR-31
     title: "Rear porch 30-amp heater outlet: not wired, exposed wires"
@@ -1373,7 +1396,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Drywall / paint
-    status: Open
+    status: Resolved
     description: >
       The attic access in the garage has been sealed shut and cannot be opened.
       With no access in the owner's closet either (SR-61), there is currently no
@@ -1385,6 +1408,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-10", note: "Added to report" }
+      - { date: "2026-12-21", note: "Closed: garage attic access opened" }
 
   - id: SR-63
     title: "Hall bathroom door: will not close or lock"
@@ -1392,7 +1416,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Finish carpentry
-    status: Open
+    status: Resolved
     description: >
       The hall bathroom door cannot be fully closed or locked. The latch does not
       line up with the strike plate in the jamb, so the door will not latch shut,
@@ -1406,6 +1430,7 @@ items:
     photos: [SR-63-a.jpg]
     history:
       - { date: "2026-12-10", note: "Added to report" }
+      - { date: "2026-12-22", note: "Closed: Schumacher removed a small cap on the bottom of the door that was causing the conflict" }
 
   - id: SR-64
     title: "Front entry door: deadbolt will not lock; weatherstripping missing"
@@ -1499,7 +1524,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Plumbing
-    status: Open
+    status: Resolved
     description: >
       One of the metal hanger straps supporting the main sewer/drain pipe along the
       basement beam has been left disconnected and hanging loose, apparently after
@@ -1512,6 +1537,7 @@ items:
     photos: [SR-68-a.jpg]
     history:
       - { date: "2026-12-12", note: "Added to report" }
+      - { date: "2026-12-22", note: "Closed" }
 
   - id: SR-69
     title: "Kitchen: granite counters on either side of the range are different depths"
@@ -1595,25 +1621,28 @@ items:
     area: "Owner's Suite"
     type: Defect
     contract: Schumacher
-    trade: Framing / flooring
+    trade: Framing / subfloor
     status: Open
     description: >
       The floor of the hallway between the top of the basement stairs and the owner's
-      suite slopes noticeably in both directions. On 12/13/26 a digital level laid on
-      the hallway floor (floor level survey line 22) read 1.0° measured north-south
-      and 0.3° measured east-west at the same spot. The Schumacher Homeowner Manual's
-      Limited Warranty Guidelines for floors (p. 23) state that Schumacher will
-      correct floors that slope more than 1/2" in 20 feet (about 0.12°). Both readings
-      exceed that standard: 0.3° is about 1-1/4" of fall in 20 feet (2-1/2 times the
-      limit), and 1.0° is about 4-1/4" in 20 feet (more than eight times the limit).
+      suite slopes noticeably. On 12/13/26 a digital level on the hallway floor (floor
+      level survey line 22) read 1.0° measured north-south and 0.3° measured east-west
+      at the same spot. On 12/22/26 we retested several spots, marked with blue
+      painter's tape, and the level read 1.0°, 1.2°, 1.2° and 1.3°. The Homeowner
+      Manual's Limited Warranty Guidelines for floors (p. 23) say Schumacher will
+      correct floors that slope more than 1/2" in 20 feet (about 0.12°). At 1.0° to
+      1.3° the hallway falls about 4-1/4" to 5-1/2" in 20 feet, eight to eleven times
+      the limit. Similar slopes in the owner's bath (SR-75) and the great room (SR-76)
+      point to the subfloor rather than the flooring.
     correction: >
-      Determine the cause (framing, subfloor or flooring installation) and correct the
-      floor to within the manual's standards: no more than 1/2" in 20 feet of slope,
-      and no ridge or dip over 1/4" within 32". Repair or replace any flooring
-      disturbed by the correction. Complete this correction before the final
-      walkthrough.
+      Inspect the subfloor and framing under the flooring, including for damage from
+      water that pooled during construction, and determine the cause of the slope.
+      Correct the subfloor or framing so the floor is within the manual's standards:
+      no more than 1/2" in 20 feet of slope, and no ridge or dip over 1/4" within 32".
+      Remove and reinstall or replace the flooring as needed. Complete this correction
+      before the final walkthrough.
     contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
-    photos: [SR-72-a.jpg]
+    photos: [SR-72-a.jpg, SR-72-c.jpg, SR-72-d.jpg, SR-72-e.jpg, SR-72-f.jpg]
     history:
       - { date: "2026-12-13", note: "Added to report" }
 
@@ -1659,4 +1688,57 @@ items:
     photos: [SR-74-a.jpg, SR-74-b.jpg]
     history:
       - { date: "2026-12-17", note: "Added to report" }
+
+  - id: SR-75
+    title: "Owner's bath floor out of level"
+    area: "Owner's Suite"
+    type: Defect
+    contract: Schumacher
+    trade: Framing / subfloor
+    status: Open
+    description: >
+      On 12/22/26 a digital level on the owner's bath floor, between the vanities,
+      read 0.5°. A gap is visible under one end of the level. At 0.5° the floor falls
+      about 2" in 20 feet, about four times the 1/2" in 20 feet that the Homeowner
+      Manual's floor guidelines allow (p. 23). The hallway outside the suite (SR-72)
+      and the great room (SR-76) show the same problem, which points to the subfloor.
+    correction: >
+      Inspect the subfloor and framing under the flooring, including for damage from
+      water that pooled during construction, and determine the cause of the slope.
+      Correct the subfloor or framing so the floor is within the manual's standards:
+      no more than 1/2" in 20 feet of slope, and no ridge or dip over 1/4" within 32".
+      Remove and reinstall or replace the flooring as needed. Complete this correction
+      before the final walkthrough.
+    contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
+    photos: [SR-75-a.jpg, SR-75-b.jpg]
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-76
+    title: "Great room floor out of level where water pooled during construction"
+    area: "Great Room & Fireplace"
+    type: Defect
+    contract: Schumacher
+    trade: Framing / subfloor
+    status: Open
+    description: >
+      On 12/22/26 a digital level read 0.5°, 0.5° and 0.7° at three spots in the great
+      room, marked with blue painter's tape. A large amount of water pooled on this
+      part of the floor during construction. At 0.5° to 0.7° the floor falls about 2"
+      to 3" in 20 feet, four to six times the 1/2" in 20 feet that the Homeowner
+      Manual's floor guidelines allow (p. 23). Together with the owner's hallway
+      (SR-72) and owner's bath (SR-75), this points to the subfloor, possibly damaged
+      by the standing water.
+    correction: >
+      Inspect the subfloor and framing under the flooring, including for damage from
+      water that pooled during construction, and determine the cause of the slope.
+      Correct the subfloor or framing so the floor is within the manual's standards:
+      no more than 1/2" in 20 feet of slope, and no ridge or dip over 1/4" within 32".
+      Remove and reinstall or replace the flooring as needed. Complete this correction
+      before the final walkthrough.
+    contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
+    photos: [SR-76-a.jpg, SR-76-b.jpg, SR-76-c.jpg]
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
 
