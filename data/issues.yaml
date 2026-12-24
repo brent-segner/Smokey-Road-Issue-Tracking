@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-22"
+  last_updated: "2026-12-23"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -47,6 +47,7 @@ areas:
   - "Exterior: Rear & Sides"
   - "Roof"
   - "Garage"
+  - "Mud Room & Laundry"
   - "Great Room & Fireplace"
   - "Kitchen"
   - "Owner's Suite"
@@ -78,14 +79,6 @@ impacts:
     construction will continue to affect the property after the open items are
     closed. We are recording them here so they are part of the same record.
   entries:
-    - title: "Floor plan not reversed; well and septic moved away from the agreed location"
-      related: [SR-38, SR-39]
-      text: |
-        The contract states that the garage should be on the high side of the homesite and that this would be verified at the homesite inspection (p. 5). The plan was not reversed to meet that requirement, and it set off a series of further changes:
-        - Schumacher moved the septic and well away from the originally agreed location between the house and the pole barn pad.
-        - Bushong (well drilling) quoted $3,391 to run a water line out to the pole barn pad.
-        - The pole barn will now need its own compact septic system to pump to the mound, instead of sharing the house's system as planned. That cost will be quoted after this project is complete.
-        - The same decision led to the extra driveway gravel in SR-39 and the unusable wet bar rough-in and steel beam in SR-38.
     - title: "Temporary heat costs incurred while electrical and HVAC work remained open"
       related: [SR-06]
       text: |
@@ -109,16 +102,6 @@ impacts:
         - He also said the trench was still not done correctly, so URE has opened an internal "OOPS" ticket and will finish the job themselves.
         - According to URE, the electrician should have been able to pull the wire through the existing conduit instead of digging the trench up again, which would have avoided the damage to the driveway.
         We ask that Schumacher restore the driveway and the disturbed areas at no cost to us, confirm with the Union County Engineer whether a re-inspection is needed, and provide updated dates for the final grade and the driveway. We also ask Schumacher to explain why the wrong wire size was installed, why the trench was re-excavated instead of pulling the wire through the conduit, and to coordinate with URE so the service connection is completed without further damage to the site.
-
-    - title: "Radon vent pipe exits the front roof instead of the rear"
-      related: [SR-61, SR-62]
-      photos: [radon-plan-rear-elevation.jpg]
-      text: |
-        During design, we were clear that nothing should break the front roofline. The front elevation is the home's main architectural feature, including the standing seam metal accent roof the contract calls for on the front elevation (p. 8).
-        - The approved plans drawn from those discussions show the radon vent on the rear roof: the Rear Elevation sheet (permit plan set p. 4, final drawing approved 04/29/26) labels it "RADON VENT" on the back roof plane (plan excerpt below).
-        - The pipe was instead run up through the front of the roof, where it breaks the front roofline.
-        - Moving it after the roof, attic and interior finishes are complete will mean new roof penetrations, patching the existing one, and rerouting pipe through finished space, so this will affect the house long after the open items are closed.
-        We ask that Schumacher explain why the pipe was not installed in the location shown on the plans, and either relocate it to the rear roof as designed, with the front penetration properly patched and sealed, or propose an acceptable alternative in writing.
 
     - title: "Flooring installed without the manufacturer's acclimation and temperature conditions"
       related: [SR-06, SR-72, SR-75, SR-76]
@@ -231,7 +214,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Grading / site drainage
-    status: Deferred
+    status: In progress
     description: >
       After rain on November 26, water was ponding against the foundation wall at
       every downspout location. The ground around the house is flat or slopes toward
@@ -256,6 +239,7 @@ items:
       - { date: "2026-11-26", note: "Water ponding at every downspout after rain; item expanded to cover grading; photos added" }
       - { date: "2026-12-21", note: "Closed: final grading completed" }
       - { date: "2026-12-22", note: "Deferred: the 12/21 final grade used only existing soil with no added fill, so the ponding is expected to return; the house will need to be regraded in the spring" }
+      - { date: "2026-12-23", note: "Final grading completed; downspout extensions long enough to carry water more than three feet from the house are in the garage, ready to install" }
 
   - id: SR-06
     title: "Flooring: installed without required temperature control and acclimation"
@@ -310,7 +294,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: In progress
+    status: Resolved
     description: >
       One of the two rear porch ceiling fans purchased for the home was never
       installed, and the replacement fans supplied were indoor models. Because the
@@ -329,6 +313,7 @@ items:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-16", note: "Replacement fans supplied were indoor models; Schumacher placed a new order for two matching outdoor fans" }
       - { date: "2026-12-17", note: "Because the Montague fan is not available, we asked Schumacher to remove one of the fans and issue a credit" }
+      - { date: "2026-12-23", note: "Closed: Schumacher provided a credit for both porch fans" }
 
   - id: SR-09
     title: "Rear roofline: damaged fascia"
@@ -353,7 +338,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Plumbing / site
-    status: Open
+    status: Resolved
     description: >
       A PVC pipe protrudes from the ground directly in front of the rear basement
       window.
@@ -365,6 +350,7 @@ items:
     photos: [SR-10-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-23", note: "Closed: PVC pipe in front of the rear basement window addressed" }
 
   - id: SR-11
     title: "Sump pump discharge: pipe sticks out about three feet from the house"
@@ -413,7 +399,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: HVAC / flooring
-    status: Open
+    status: Deferred
     description: >
       The floor register in the toilet area does not sit level with the finished
       floor. The round ductwork below the opening is not fully transitioned to the
@@ -431,6 +417,8 @@ items:
     photos: [SR-13-a.jpg, SR-13-b.jpg, SR-13-c.jpg, SR-13-d.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-23", note: "Deferred: Schumacher nailed the register down and trimmed the aluminum duct; we will tape the opening after closing" }
+
   - id: SR-14
     title: "Outlets and switches: uneven heights and mismatched plates"
     area: "Great Room & Fireplace"
@@ -906,7 +894,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Site / layout
-    status: Not correctable
+    status: Resolved
     description: >
       About 200 tons of gravel had to be brought in to make the driveway usable, on
       top of the gravel bought through Schumacher at the start of the project. The
@@ -920,6 +908,7 @@ items:
     photos: [SR-39-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-23", note: "Closed: Schumacher credited $2,500 for the gravel. We are no longer pursuing the floor plan, well and septic location concern" }
 
   - id: SR-40
     title: "Porch outlets and under-counter lights: not wired"
@@ -1350,7 +1339,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: In progress
+    status: Resolved
     description: >
       There is no light fixture over the basement stairs, so the light switch at
       the top of the stairs does not control anything. Right now the only way to
@@ -1367,6 +1356,8 @@ items:
     history:
       - { date: "2026-12-10", note: "Added to report" }
       - { date: "2026-12-16", note: "A temporary light was installed to pass inspection. A silver/brushed nickel fixture will be installed on the next visit" }
+      - { date: "2026-12-23", note: "Closed: basement stairway light installed and working from the top switch" }
+
   - id: SR-61
     title: "Owner's walk-in closet: attic access shown on the final plans was not installed"
     area: "Owner's Suite"
@@ -1648,7 +1639,7 @@ items:
 
   - id: SR-73
     title: "Laundry room door to garage sticks badly; needs adjustment"
-    area: "Garage"
+    area: "Mud Room & Laundry"
     type: Workmanship
     contract: Schumacher
     trade: Trim / doors
@@ -1741,4 +1732,160 @@ items:
     history:
       - { date: "2026-12-22", note: "Added to report" }
 
+  - id: SR-77
+    title: "Outer garage door: dented where the temporary-heat propane hose was run"
+    area: "Garage"
+    type: Damage
+    contract: Schumacher
+    trade: Garage door
+    status: Open
+    description: >
+      The outer garage door has a dent where the propane hose for the temporary
+      heaters was run into the garage.
+    correction: >
+      Repair the dent or replace the damaged door panel so it matches the rest of the
+      door, and confirm the door still seals and operates properly.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
 
+  - id: SR-78
+    title: "Dryer vent: no seal around the wall penetration"
+    area: "Mud Room & Laundry"
+    type: Incomplete
+    contract: Schumacher
+    trade: HVAC
+    status: Open
+    description: >
+      The dryer vent where it passes through the wall in the mud room / laundry area
+      is not sealed. The gap around the vent pipe lets outside air, moisture and pests
+      in.
+    correction: >
+      Seal the gap around the dryer vent penetration with an appropriate sealant or
+      trim collar so it is airtight, and confirm the vent is connected and supported.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-79
+    title: "Mud room lights: one switch overrides the other"
+    area: "Mud Room & Laundry"
+    type: Defect
+    contract: Schumacher
+    trade: Electrical (Troyer)
+    status: Open
+    description: >
+      The mud room lights are controlled from two switches, but they are not wired as
+      a proper three-way circuit. The wall switch acts as a master: when it is off,
+      the other switch cannot turn the lights on.
+    correction: >
+      Rewire the circuit as a standard three-way so either switch can turn the lights
+      on or off regardless of the other switch's position.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-80
+    title: "Kitchen: InSinkErator instant hot not installed; countertop hole not drilled"
+    area: "Kitchen"
+    type: Incomplete
+    contract: Schumacher
+    trade: Plumbing / Countertops
+    status: Open
+    description: >
+      The contract includes an InSinkErator instant hot (only) water dispenser at the
+      kitchen sink with the Indulge Modern hot-only faucet (FH3300SN) in satin nickel,
+      with an additional countertop hole included. The unit has not been installed and
+      the hole in the countertop has not been drilled.
+    correction: >
+      Drill the countertop hole, then install and connect the instant hot unit and
+      faucet as specified, and confirm it heats and dispenses properly with no leaks.
+    contract_ref: "Contract p. 14 (InSinkErator Instant Hot at kitchen sink, $1,003)"
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-81
+    title: "Fireplace: stonework not complete"
+    area: "Great Room & Fireplace"
+    type: Incomplete
+    contract: Schumacher
+    trade: Masonry
+    status: Open
+    description: >
+      The contract includes Amherst limestone on the fireplace from the floor to the
+      one-story ceiling. The stonework has not been completed.
+    correction: >
+      Complete the stone from the floor to the one-story ceiling as specified, clean
+      the stone, and protect the surrounding flooring and walls during the work.
+    contract_ref: "Contract p. 3 (Stone to one-story ceiling, $3,263)"
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-82
+    title: "Fireplace: doors and surround not installed; hearth not finished"
+    area: "Great Room & Fireplace"
+    type: Incomplete
+    contract: Schumacher
+    trade: Fireplace / Masonry
+    status: Open
+    description: >
+      The fireplace casing and doors have not been installed, and the hearth in front
+      of the fireplace has not been finished. The contract calls for a floor-level
+      hearth in Brown hearthstone.
+    correction: >
+      Install the fireplace casing and doors, and finish the floor-level hearth in the
+      specified hearthstone so it meets the surrounding flooring cleanly. Confirm the
+      fireplace and its fan kit are complete and operate properly.
+    contract_ref: "Contract p. 3 (42\" wood-burning fireplace, $6,309; hearth at floor level, Brown hearthstone)"
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-83
+    title: "Basement: radon seal not applied"
+    area: "Basement"
+    type: Incomplete
+    contract: Schumacher
+    trade: Radon / Concrete
+    status: Open
+    description: >
+      The contract includes a passive sub-slab depressurization (radon) system with a
+      sealed sump. The radon sealing in the basement has not been applied.
+    correction: >
+      Complete the radon sealing specified in the contract, including sealing the
+      sump, and confirm the system is installed as described: vent pipe marked "Radon
+      Reduction System" at every floor level, and an outlet and light in the attic for
+      a future fan.
+    contract_ref: "Contract p. 23 (Passive sub-slab depressurization system, radon rough-in, $2,900)"
+    photos: []
+    history:
+      - { date: "2026-12-22", note: "Added to report" }
+
+  - id: SR-84
+    title: "Radon vent pipe exits the front roof instead of the rear"
+    area: "Roof"
+    type: Not as contracted
+    contract: Schumacher
+    trade: Plumbing / roofing
+    status: Acknowledged
+    description: >
+      During design, we were clear that nothing should break the front roofline, which
+      is the home's main architectural feature and includes the standing seam metal
+      accent roof called for on the front elevation (p. 8). The approved plans show
+      the radon vent on the rear roof: the Rear Elevation sheet (permit plan set p. 4,
+      final drawing approved 04/29/26) labels it "RADON VENT" on the back roof plane
+      (plan excerpt below). The pipe was instead run up through the front of the roof.
+    correction: >
+      Relocate the radon vent to the rear roofline as shown on the approved plans, and
+      patch and seal the front roof penetration so it is weathertight and matches the
+      surrounding roof. Schumacher has agreed to move the vent to the rear.
+    contract_ref: "p. 8: standing seam metal accent roof, front elevation; permit plan set p. 4 (Rear Elevation)"
+    photos: [SR-84-a.jpg]
+    history:
+      - { date: "2026-11-27", note: "Raised in the ongoing concerns section of the report" }
+      - { date: "2026-12-23", note: "Added to the item list; Schumacher agreed to move the vent to the rear roofline" }
