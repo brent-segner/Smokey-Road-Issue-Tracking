@@ -852,24 +852,37 @@ items:
       - { date: "2026-11-19", note: "Added to report" }
 
   - id: SR-37
-    title: "EV charger circuit: 50-amp breaker installed instead of 60-amp hardwired"
+    title: "EV charger circuit: 50-amp breaker and 6-gauge NM-B cable installed instead of a 60-amp hardwired circuit"
     area: "Garage"
     type: Not as contracted
     contract: Troyer (homeowner contract)
     trade: Electrical (Troyer)
     status: Open
     description: >
-      The homeowners have a 60-amp hardwired Tesla charger. A 50-amp breaker and
-      plug were installed instead, which limits charging to about 32 amps instead
-      of 48. The homeowners will mount the charger themselves.
+      We contracted Troyer for a 60-amp hardwired circuit for our Tesla Wall
+      Connector. A 50-amp breaker and plug were installed instead, which limits
+      charging to 40 amps instead of 48. The homeowners will mount the charger
+      themselves.
+      The cable run to the charger location is Cerrowire NM-B 6-3 with ground
+      (printed "NM-B 6-3 W/G 600V (UL)", photos below). Swapping the breaker alone
+      will not fix this. NM-B cable is limited to its 60°C ampacity (NEC 334.80),
+      which for 6 AWG copper is 55 amps. A charger drawing 48 amps continuously
+      needs a circuit rated for at least 60 amps (125% of the load, NEC 625.42 and
+      210.19). Tesla's installation manual likewise calls for 4 AWG copper when the
+      circuit is protected by a 60°C-rated breaker. As installed, the cable cannot
+      support the 60-amp circuit we contracted for.
     correction: >
-      Replace the 50-amp breaker with a 60-amp breaker, provided the installed wire is
-      rated for 60 amps. The homeowners will hardwire the charger themselves later.
-    contract_ref: "Troyer agreement (homeowner-paid)"
-    photos: [SR-37-a.jpg, SR-37-b.jpg]
+      Provide the contracted 60-amp circuit: replace the 6-gauge NM-B with
+      conductors rated for 60 amps (for example 4 AWG copper NM-B, or 6 AWG THHN/THWN-2
+      in conduit with 75°C terminations), install a 60-amp double-pole breaker, and
+      have the work inspected. Do not install a 60-amp breaker on the existing
+      6-gauge NM-B cable. The homeowners will hardwire the charger themselves.
+    contract_ref: "Troyer agreement (homeowner-paid); NEC 334.80, 625.42, 210.19; Tesla Wall Connector installation manual (circuit breaker rating)"
+    photos: [SR-37-a.jpg, SR-37-b.jpg, SR-37-c.jpg, SR-37-d.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-17", note: "Remaining: replace the 50-amp breaker with a 60-amp breaker" }
+      - { date: "2026-12-23", note: "Cable to the charger identified as 6-gauge NM-B, which is rated 55 amps and cannot carry the contracted 60-amp circuit; photos added" }
   - id: SR-38
     title: "Basement finish area: wet bar rough-in and steel beam no longer usable as planned"
     area: "Basement"
