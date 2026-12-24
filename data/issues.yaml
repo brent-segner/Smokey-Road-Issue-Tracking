@@ -80,6 +80,7 @@ impacts:
     closed. We are recording them here so they are part of the same record.
   entries:
     - title: "Temporary heat costs incurred while electrical and HVAC work remained open"
+      hidden: true  # no longer pursued (2026-12-23)
       related: [SR-06]
       text: |
         Under the contract, homeowners pay for temporary heat during construction (p. 30, ¶15). Because the electrical and HVAC work ran well past the original completion estimates, we paid for temporary heat far longer than planned. Schumacher billed it in two change orders:
@@ -90,6 +91,7 @@ impacts:
         Schumacher removed the temporary heat about a week before the electric service was turned on and the home's HVAC system could be used. We are no longer paying rental costs. However, if the house could go a week without heat before the HVAC was running, that undercuts the reason given for the expense: that heat was needed to protect the drywall and flooring. It also bears on the flooring acclimation concern below (SR-06), since the floors went through that period without temperature control.
         We ask Schumacher to confirm that Change Orders 123 and 124 are the final temporary heat charges, and to provide the underlying rental and propane invoices showing the 18% surcharge.
     - title: "Electrical trench re-excavated through the site and driveway after county approval"
+      hidden: true  # closed 2026-12-23: Troyer credited $1,800 for the wire
       related: [SR-05, SR-39]
       photos: [trench-2026-11-27-a.jpg, trench-2026-11-27-b.jpg, trench-2026-11-27-c.jpg, trench-2026-11-27-d.jpg]
       text: |
@@ -101,6 +103,7 @@ impacts:
         - On December 1, Ron Rowling of Union Rural Electric (URE) told us that when URE went to make the final connection on November 17, they found the electrician had used 650 wire instead of 350. He said 650 is unusual for a home and is typically reserved for industrial use.
         - He also said the trench was still not done correctly, so URE has opened an internal "OOPS" ticket and will finish the job themselves.
         - According to URE, the electrician should have been able to pull the wire through the existing conduit instead of digging the trench up again, which would have avoided the damage to the driveway.
+        - Closed December 23, 2026: Troyer credited $1,800 for the wire.
         We ask that Schumacher restore the driveway and the disturbed areas at no cost to us, confirm with the Union County Engineer whether a re-inspection is needed, and provide updated dates for the final grade and the driveway. We also ask Schumacher to explain why the wrong wire size was installed, why the trench was re-excavated instead of pulling the wire through the conduit, and to coordinate with URE so the service connection is completed without further damage to the site.
 
     - title: "Flooring installed without the manufacturer's acclimation and temperature conditions"
@@ -873,7 +876,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Design / coordination
-    status: Not correctable
+    status: Resolved
     description: >
       The original drawings and final plans placed the wet bar and finishable area
       here. Moving the electrical, well, and sewer to the same side of the house
@@ -887,6 +890,7 @@ items:
     photos: [SR-38-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-23", note: "Closed: Schumacher provided a credit for the wet bar rough-in and steel beam" }
 
   - id: SR-39
     title: "Driveway: about 200 tons of additional gravel needed"

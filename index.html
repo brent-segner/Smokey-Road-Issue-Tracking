@@ -245,9 +245,9 @@ function mdLite(t){ // paragraphs and "- " bullet lists only
   if(ul.length)out.push(`<ul>${ul.join("")}</ul>`);return out.join("");
 }
 function renderImpacts(){
-  const I=DATA.impacts; if(!I||!(I.entries||[]).length) return;
+  const I=DATA.impacts; const IE=((I&&I.entries)||[]).filter(e=>!e.hidden); if(!IE.length) return;
   $("#impacts").innerHTML=`<h2>Ongoing concerns and lasting impacts</h2>${I.intro?`<p class="field">${esc(I.intro)}</p>`:""}`+
-    I.entries.map(e=>`<div class="impact"><h3>${esc(e.title)}</h3>${mdLite(e.text)}${(e.photos||[]).length?`<div class="photos">${e.photos.map(p=>`<a href="photos/${esc(p)}" target="_blank" rel="noopener"><img loading="lazy" src="photos/thumbs/${esc(p)}" alt="${esc(e.title)} photo"></a>`).join("")}</div>`:""}${(e.related||[]).length?`<p class="field"><span class="k">Related items</span>${e.related.map(r=>`<a href="#${esc(r)}">${esc(r)}</a>`).join(", ")}</p>`:""}</div>`).join("");
+    IE.map(e=>`<div class="impact"><h3>${esc(e.title)}</h3>${mdLite(e.text)}${(e.photos||[]).length?`<div class="photos">${e.photos.map(p=>`<a href="photos/${esc(p)}" target="_blank" rel="noopener"><img loading="lazy" src="photos/thumbs/${esc(p)}" alt="${esc(e.title)} photo"></a>`).join("")}</div>`:""}${(e.related||[]).length?`<p class="field"><span class="k">Related items</span>${e.related.map(r=>`<a href="#${esc(r)}">${esc(r)}</a>`).join(", ")}</p>`:""}</div>`).join("");
   $("#impacts").hidden=false;
 }
 
