@@ -1498,7 +1498,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Cleaning
-    status: Open
+    status: In progress
     description: >
       Earlier in the year, while the egress window opening was left open without a
       window (see SR-15), the basement flooded and sat with standing water and mud.
@@ -1512,6 +1512,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-12", note: "Added to report" }
+      - { date: "2026-12-23", note: "In progress: Schumacher attempted to clean the basement, but a lot of dried mud remains on the floor" }
 
   - id: SR-68
     title: "Basement: sewer pipe support strap left hanging"
