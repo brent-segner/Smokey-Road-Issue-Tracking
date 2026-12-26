@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-23"
+  last_updated: "2026-12-26"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -107,12 +107,12 @@ impacts:
         We ask that Schumacher restore the driveway and the disturbed areas at no cost to us, confirm with the Union County Engineer whether a re-inspection is needed, and provide updated dates for the final grade and the driveway. We also ask Schumacher to explain why the wrong wire size was installed, why the trench was re-excavated instead of pulling the wire through the conduit, and to coordinate with URE so the service connection is completed without further damage to the site.
 
     - title: "Flooring installed without the manufacturer's acclimation and temperature conditions"
-      related: [SR-06, SR-72, SR-75, SR-76]
+      related: [SR-06, SR-72, SR-75, SR-76, SR-85]
       text: |
         The manufacturers of the laminate and LVT require the rooms and materials to be held within a set temperature range before installation (24 to 72 hours), during installation, and for at least 48 hours afterward. The flooring appears to have been installed without an adequate acclimation period, and doors and windows were repeatedly left open during the heating season.
         - Problems from poor acclimation, such as gapping, peaking or separation at the seams, often show up over the first heating and cooling seasons rather than right away.
         - The Homeowner Manual covers vinyl seams over 1/16" and other floor defects during the one-year warranty (p. 46).
-        The out-of-level floors in the owner's hallway, owner's bath and great room (SR-72, SR-75, SR-76) are a separate problem: a slope measured over several feet points to the subfloor or framing, while poor acclimation typically shows up as gaps or peaks at the seams. The subfloor inspection requested in those items should help show how much of the unevenness comes from each cause.
+        The out-of-level floors in the owner's hallway, owner's bath, great room, guest bath and junior suite bath (SR-72, SR-75, SR-76, SR-85) are a separate problem: a slope measured over several feet points to the subfloor or framing, while poor acclimation typically shows up as gaps or peaks at the seams. The subfloor inspection requested in those items should help show how much of the unevenness comes from each cause.
         We will monitor the floors through the first year and file any warranty claims in writing. We still ask Schumacher to provide the installation dates and the temperature conditions during installation.
 
 items:
@@ -790,7 +790,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Finish carpentry
-    status: Open
+    status: Acknowledged
     description: >
       The ends of the quarter round are not finished and have not been stained to
       match the trim.
@@ -800,6 +800,7 @@ items:
     photos: [SR-33-a.jpg, SR-33-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-26", note: "Schumacher agreed all quarter round ends need to be stained; we still disagree with Schumacher that the beveling was done correctly" }
 
   - id: SR-34
     title: "Kitchen island trim: not stained"
@@ -823,7 +824,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Drywall / trim
-    status: Open
+    status: In progress
     description: >
       There is a large gap along the top wall of the Bedroom 3 window.
     correction: >
@@ -832,7 +833,7 @@ items:
     photos: [SR-35-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
-
+      - { date: "2026-12-26", note: "Drywallers have started building out the gap, but the finish is still uneven" }
 
   - id: SR-36
     title: "Generator inlet and lockout (interlock): not installed"
@@ -1907,3 +1908,31 @@ items:
     history:
       - { date: "2026-11-27", note: "Raised in the ongoing concerns section of the report" }
       - { date: "2026-12-23", note: "Added to the item list; Schumacher agreed to move the vent to the rear roofline" }
+
+  - id: SR-85
+    title: "Guest bath and junior suite bath floors out of level"
+    area: "Junior Suite"
+    type: Defect
+    contract: Schumacher
+    trade: Framing / subfloor
+    status: Open
+    description: >
+      On 12/26/26 we found more out-of-level floor in the guest bath and the junior
+      suite bath. The spots are marked with blue painter's tape. A digital level read
+      1.1° at one marked spot and 0.5° at the others (photos below). At 1.1° the floor
+      falls about 4-1/2" in 20 feet, roughly nine times the 1/2" in 20 feet that the
+      Homeowner Manual's floor guidelines allow (p. 23); at 0.5° it falls about 2" in
+      20 feet, about four times the allowance. Together with the owner's hallway (SR-72), owner's bath (SR-75) and great
+      room (SR-76), this makes five rooms with the same problem, which points to the
+      subfloor or framing rather than isolated spots.
+    correction: >
+      Inspect the subfloor and framing under the flooring in both bathrooms as part of
+      the same investigation requested in SR-72, SR-75 and SR-76, and determine the
+      cause of the slope. Correct the subfloor or framing so the floors are within the
+      manual's standards: no more than 1/2" in 20 feet of slope, and no ridge or dip
+      over 1/4" within 32". Remove and reinstall or replace the flooring as needed.
+      Complete this correction before the final walkthrough.
+    contract_ref: "Homeowner Manual p. 23 (Rough Carpentry: floors)"
+    photos: [SR-85-a.jpg, SR-85-b.jpg]
+    history:
+      - { date: "2026-12-26", note: "Added to report" }
