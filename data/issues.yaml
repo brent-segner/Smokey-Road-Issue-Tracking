@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-26"
+  last_updated: "2026-12-28"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -217,7 +217,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Grading / site drainage
-    status: In progress
+    status: Resolved
     description: >
       After rain on November 26, water was ponding against the foundation wall at
       every downspout location. The ground around the house is flat or slopes toward
@@ -226,14 +226,14 @@ items:
       drains away from the foundation, with the grade falling at least 6 inches within
       the first 10 feet. On 12/21/26 Schumacher did a final grade, but it used only
       the soil already around the house. No fill was brought in, so the grade is
-      expected to settle back toward the foundation within a few months. We understand
-      the downspout extensions are outside the contract and will install them
-      ourselves after closing; extensions alone will not solve this if the grade
-      slopes toward the house.
+      expected to settle back toward the foundation within a few months. Schumacher
+      has said it will not regrade in the spring and that any further grading is our
+      responsibility. Schumacher will install the downspout extensions it has on
+      site; extensions alone will not solve this if the grade slopes toward the house.
     correction: >
-      Regrade in the spring, bringing in fill as needed so the ground slopes away from
-      the foundation on all sides and meets R401.3. Confirm how much of the Additional
-      Grading Allowance has been used.
+      Install the downspout extensions at every downspout so water discharges at least
+      three feet from the foundation. Confirm how much of the Additional Grading
+      Allowance has been used.
     contract_ref: "p. 7: Included Soffits, Fascia and Downspouts; p. 23: Additional Grading Allowance ($2,000)"
     photos: [SR-05-b.jpg, SR-05-c.jpg, SR-05-d.jpg, SR-05-a.jpg]
     history:
@@ -243,6 +243,8 @@ items:
       - { date: "2026-12-21", note: "Closed: final grading completed" }
       - { date: "2026-12-22", note: "Deferred: the 12/21 final grade used only existing soil with no added fill, so the ponding is expected to return; the house will need to be regraded in the spring" }
       - { date: "2026-12-23", note: "Final grading completed; downspout extensions long enough to carry water more than three feet from the house are in the garage, ready to install" }
+      - { date: "2026-12-27", note: "Schumacher: will not regrade in the spring; further grading is the homeowners' responsibility. Schumacher will install the downspout extensions" }
+      - { date: "2026-12-28", note: "Closed: downspout extensions installed" }
 
   - id: SR-06
     title: "Flooring: installed without required temperature control and acclimation"
@@ -319,18 +321,19 @@ items:
       - { date: "2026-12-23", note: "Closed: Schumacher provided a credit for both porch fans" }
 
   - id: SR-09
-    title: "Rear roofline: damaged fascia"
+    title: "Rear roofline: damaged drip edge"
     area: "Roof"
     type: Defect
     contract: Schumacher
     trade: Framing / roofing
     status: Open
     description: >
-      The fascia along the rear roofline has visible damage. A dip that appears in the
+      The drip edge along the rear roofline has visible damage. A dip that appears in the
       roofline from the rear may be an optical illusion; we will check it again after
       taking possession.
     correction: >
-      Repair or replace the damaged fascia so it matches the surrounding fascia.
+      Repair or replace the damaged drip edge so it matches the surrounding drip edge
+      and sheds water properly.
     contract_ref: ""
     photos: [SR-09-a.jpg, SR-09-b.jpg, SR-09-c.jpg, SR-09-d.jpg, SR-09-e.jpg]
     history:
@@ -381,20 +384,28 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Concrete
-    status: In progress
+    status: Deferred
     description: >
       Wood forms used to pour the front and rear porch concrete remain in place.
 
       As of December 10, the wood forms have been removed, but the shims are still
       in place and the area has not been cleaned up.
+
+      As of December 26, the rear porch is complete. At the front porch, shims are
+      still in place under the slab edge, and the concrete that ran out under the
+      forms has been left as a rough, ragged ledge along the top of the foundation
+      wall, with loose stones embedded in it (photos below).
     correction: >
-      Remove the remaining shims, clean up the area, and finish the exposed concrete
-      edges without damaging the concrete or adjacent finishes.
+      At the front porch, remove the remaining shims, chip back and clean up the
+      concrete that ran out under the forms, and finish the exposed edge along the
+      foundation wall without damaging the concrete or adjacent finishes.
     contract_ref: ""
-    photos: [SR-12-a.jpg, SR-12-b.jpg, SR-12-c.jpg]
+    photos: [SR-12-d.jpg, SR-12-e.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-10", note: "Wood forms removed; shims still in place and area not cleaned up" }
+      - { date: "2026-12-26", note: "Rear porch complete; front porch shims and concrete cleanup still needed; photos updated" }
+      - { date: "2026-12-28", note: "Deferred: shims removed; we will clean up the concrete overflow ourselves after taking possession" }
 
   - id: SR-13
     title: "Owner's bath floor register: does not sit level; round duct obstructs the cover"
@@ -450,7 +461,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Foundation / windows
-    status: Open
+    status: Deferred
     description: >
       Cement has been applied over the egress window frame (inside view). From
       outside, the egress well appears to be missing its security bolts.
@@ -462,6 +473,8 @@ items:
     photos: [SR-15-a.jpg, SR-15-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-26", note: "Cement removed from the window frame; we have not yet confirmed whether the security bolts have been added to the egress well" }
+      - { date: "2026-12-28", note: "Deferred: we will add the egress well security bolts ourselves after closing" }
 
   - id: SR-16
     title: "Kitchen island pendant: ceiling box poorly framed"
@@ -487,7 +500,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Countertops
-    status: Open
+    status: Resolved
     description: >
       Visible gaps exist between the granite and the walls on both sides of the
       refrigerator.
@@ -499,6 +512,7 @@ items:
     photos: [SR-18-a.jpg, SR-18-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed: gaps caulked" }
 
   - id: SR-19
     title: "Great Room ceiling fan rough-in: no cover, box unfinished"
@@ -524,7 +538,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Drywall / paint
-    status: In progress
+    status: Resolved
     description: >
       Drywall in the owner's closet remains open and damaged where the electrician
       added a light switch and wiring that had been left out.
@@ -541,6 +555,7 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-10", note: "Drywall patched; paint still needed" }
+      - { date: "2026-12-28", note: "Closed: closet painted" }
 
   - id: SR-21
     title: "Paint: thin coverage and paint on cabinets and trim"
@@ -548,7 +563,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Painting
-    status: Open
+    status: In progress
     description: >
       Some walls have thin or missed paint coverage, and paint has been left on
       cabinets and trim in multiple rooms. The photos are examples, not a complete
@@ -560,6 +575,7 @@ items:
     photos: [SR-21-a.jpg, SR-21-b.jpg, SR-21-c.jpg, SR-21-d.jpg, SR-21-e.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-28", note: "House painted; touch-up areas remain, marked with blue painter's tape" }
 
   - id: SR-22
     title: "Trim, doors, and walls: scratches and dents"
@@ -567,7 +583,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Finish carpentry / drywall
-    status: Open
+    status: In progress
     description: >
       Several areas of trim, doors (including the pantry door), and walls have
       visible scratches or dents. The photos are examples, not a complete list.
@@ -577,6 +593,7 @@ items:
     photos: [SR-22-a.jpg, SR-22-b.jpg, SR-22-c.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-28", note: "Trim stained; touch-up areas remain, marked with blue painter's tape" }
 
   - id: SR-23
     title: "Garage overhead door: gaps at frame and exposed wood trim"
@@ -790,7 +807,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Finish carpentry
-    status: Acknowledged
+    status: Resolved
     description: >
       The ends of the quarter round are not finished and have not been stained to
       match the trim.
@@ -801,6 +818,7 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-26", note: "Schumacher agreed all quarter round ends need to be stained; we still disagree with Schumacher that the beveling was done correctly" }
+      - { date: "2026-12-28", note: "Closed: quarter round ends stained" }
 
   - id: SR-34
     title: "Kitchen island trim: not stained"
@@ -808,7 +826,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Finish carpentry
-    status: Open
+    status: Resolved
     description: >
       Trim on the kitchen island has been left unstained.
     correction: >
@@ -817,6 +835,7 @@ items:
     photos: [SR-34-a.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed: island trim stained" }
 
   - id: SR-35
     title: "Bedroom 3 window: large gap at top wall"
@@ -824,7 +843,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Drywall / trim
-    status: In progress
+    status: Resolved
     description: >
       There is a large gap along the top wall of the Bedroom 3 window.
     correction: >
@@ -834,6 +853,7 @@ items:
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-26", note: "Drywallers have started building out the gap, but the finish is still uneven" }
+      - { date: "2026-12-28", note: "Closed" }
 
   - id: SR-36
     title: "Generator inlet and lockout (interlock): not installed"
@@ -853,7 +873,7 @@ items:
       - { date: "2026-11-19", note: "Added to report" }
 
   - id: SR-37
-    title: "EV charger circuit: 50-amp breaker and 6-gauge NM-B cable installed instead of a 60-amp hardwired circuit"
+    title: "EV charger circuit: 50-amp breaker installed instead of 60-amp hardwired"
     area: "Garage"
     type: Not as contracted
     contract: Troyer (homeowner contract)
@@ -865,25 +885,23 @@ items:
       charging to 40 amps instead of 48. The homeowners will mount the charger
       themselves.
       The cable run to the charger location is Cerrowire NM-B 6-3 with ground
-      (printed "NM-B 6-3 W/G 600V (UL)", photos below). Swapping the breaker alone
-      will not fix this. NM-B cable is limited to its 60°C ampacity (NEC 334.80),
-      which for 6 AWG copper is 55 amps. A charger drawing 48 amps continuously
-      needs a circuit rated for at least 60 amps (125% of the load, NEC 625.42 and
-      210.19). Tesla's installation manual likewise calls for 4 AWG copper when the
-      circuit is protected by a 60°C-rated breaker. As installed, the cable cannot
-      support the 60-amp circuit we contracted for.
+      (printed "NM-B 6-3 W/G 600V (UL)", photos below). We raised whether 6-gauge
+      NM-B, which is rated 55 amps (NEC 334.80), can carry the 60-amp circuit and the
+      charger's 48-amp continuous load. Troyer has stated that the existing cable is
+      sufficient for the circuit.
     correction: >
-      Provide the contracted 60-amp circuit: replace the 6-gauge NM-B with
-      conductors rated for 60 amps (for example 4 AWG copper NM-B, or 6 AWG THHN/THWN-2
-      in conduit with 75°C terminations), install a 60-amp double-pole breaker, and
-      have the work inspected. Do not install a 60-amp breaker on the existing
-      6-gauge NM-B cable. The homeowners will hardwire the charger themselves.
-    contract_ref: "Troyer agreement (homeowner-paid); NEC 334.80, 625.42, 210.19; Tesla Wall Connector installation manual (circuit breaker rating)"
+      Replace the 50-amp breaker with a 60-amp double-pole breaker as contracted.
+      Because Troyer has stated the existing cable is sufficient, please confirm that
+      in writing, and confirm the circuit passes inspection at 60 amps. Once the
+      charger is installed, we will confirm it operates at the expected charging rate.
+    contract_ref: "Troyer agreement (homeowner-paid)"
     photos: [SR-37-a.jpg, SR-37-b.jpg, SR-37-c.jpg, SR-37-d.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-17", note: "Remaining: replace the 50-amp breaker with a 60-amp breaker" }
       - { date: "2026-12-23", note: "Cable to the charger identified as 6-gauge NM-B, which is rated 55 amps and cannot carry the contracted 60-amp circuit; photos added" }
+      - { date: "2026-12-26", note: "Troyer: the existing 6-gauge cable is sufficient. Remaining: install the 60-amp breaker" }
+
   - id: SR-38
     title: "Basement finish area: wet bar rough-in and steel beam no longer usable as planned"
     area: "Basement"
@@ -1160,20 +1178,22 @@ items:
     type: Defect
     contract: Schumacher
     trade: Plumbing
-    status: Open
+    status: Acknowledged
     description: >
       The owner's bath soaking tub has a visible crack in its finish, running down
       the side of the tub toward the edge where it meets the tile, with brown
       staining along it. The tub is new and has not been used.
     correction: >
-      Replace the cracked tub. If a repair is proposed instead, provide the
-      manufacturer's written approval of the repair method and confirm it does not
-      affect the warranty.
+      Repair the crack so it is not visible and the finish is sound, with the
+      manufacturer's written approval of the repair method and confirmation that it
+      does not affect the tub's warranty. If the repair does not hold or the crack
+      remains visible, replace the tub.
     contract_ref: "p. 16: Mariposa soaking tub (60\" × 36\")"
     notes: "The tub drain connection is in SR-47."
     photos: [SR-51-a.jpg, SR-51-b.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+      - { date: "2026-12-27", note: "Steven Price: a repair technician is coming out to repair the tub" }
 
   - id: SR-52
     title: "Trim at top of basement stairs: marked by temporary-heat propane hose fitting"
@@ -1181,7 +1201,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Temporary heat / finish carpentry
-    status: Open
+    status: Resolved
     description: >
       The propane line for the temporary heaters was run down the basement stairs
       with a hose joint resting directly against the stained trim at the top of the
@@ -1195,6 +1215,8 @@ items:
     photos: [SR-52-a.jpg]
     history:
       - { date: "2026-11-29", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed: trim sanded and restained" }
+
   - id: SR-53
     title: "Garage service door: trim stain on the white door and jamb"
     area: "Garage"
@@ -1261,7 +1283,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Concrete / foundation
-    status: Open
+    status: Deferred
     description: >
       The basement floor slab has a crack that measures about 14 feet long and
       about 1/4 inch wide. It runs across the slab from a corner at the
@@ -1278,6 +1300,7 @@ items:
     photos: [SR-56-a.jpg, SR-56-b.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
+      - { date: "2026-12-28", note: "Deferred: the crack was caulked; we will request the repair under the one-year warranty" }
 
   - id: SR-57
     title: "Bird droppings throughout the house: include in final cleaning"
@@ -1285,7 +1308,7 @@ items:
     type: Damage
     contract: Schumacher
     trade: Site supervision / cleaning
-    status: Open
+    status: In progress
     description: >
       In early December, birds got into the house through the open basement window,
       and an open basement door let them reach the main floor. They left droppings on
@@ -1305,6 +1328,7 @@ items:
     photos: [SR-57-a.jpg, SR-57-b.jpg, SR-57-c.jpg, SR-57-d.jpg]
     history:
       - { date: "2026-12-05", note: "Added to report" }
+      - { date: "2026-12-27", note: "Initial cleaning done; a few small bird droppings remain in the owner's bedroom, to be cleaned in the final cleaning" }
 
   - id: SR-58
     title: "Water heater drain pan: too small, and not piped to the floor drain"
@@ -1382,7 +1406,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Framing / drywall
-    status: Open
+    status: Scheduled
     description: >
       The final CAD plans show an attic access opening, labeled "ATTIC RGH
       22-1/2" x 32"", in the ceiling of the owner's walk-in closet. No attic access was installed
@@ -1398,6 +1422,7 @@ items:
     photos: [SR-61-a.jpg]
     history:
       - { date: "2026-12-10", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: attic access scheduled for 12/30" }
 
   - id: SR-62
     title: "Garage attic access: sealed shut"
@@ -1491,7 +1516,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Foundation / windows
-    status: Open
+    status: Resolved
     description: >
       When the basement glass block windows were removed and reinstalled, the crew
       left concrete and mortar droppings on the basement floor and did not clean them
@@ -1505,6 +1530,7 @@ items:
     photos: [SR-66-a.jpg, SR-66-b.jpg, SR-66-c.jpg]
     history:
       - { date: "2026-12-12", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed" }
 
   - id: SR-67
     title: "Basement floor: dried mud left from when the basement flooded"
@@ -1512,7 +1538,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Cleaning
-    status: In progress
+    status: Deferred
     description: >
       Earlier in the year, while the egress window opening was left open without a
       window (see SR-15), the basement flooded and sat with standing water and mud.
@@ -1527,6 +1553,7 @@ items:
     history:
       - { date: "2026-12-12", note: "Added to report" }
       - { date: "2026-12-23", note: "In progress: Schumacher attempted to clean the basement, but a lot of dried mud remains on the floor" }
+      - { date: "2026-12-26", note: "Deferred: we will clean the remaining mud ourselves after taking possession" }
 
   - id: SR-68
     title: "Basement: sewer pipe support strap left hanging"
@@ -1555,7 +1582,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Countertops
-    status: Open
+    status: Scheduled
     description: >
       The granite counters on the two sides of the range opening do not match.
       Measured the same way on each side, one counter is about 24-7/8" deep and the
@@ -1574,6 +1601,7 @@ items:
     photos: [SR-69-a.jpg, SR-69-b.jpg]
     history:
       - { date: "2026-12-13", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: granite repair scheduled for 12/29" }
 
   - id: SR-70
     title: "GFI outlets shown on the electrical plans not installed: kitchen, laundry, morning room, owner's bath, basement (10 missing, 1 not verified)"
@@ -1632,7 +1660,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Framing / subfloor
-    status: Open
+    status: Scheduled
     description: >
       The floor of the hallway between the top of the basement stairs and the owner's
       suite slopes noticeably. On 12/13/26 a digital level on the hallway floor (floor
@@ -1655,6 +1683,7 @@ items:
     photos: [SR-72-a.jpg, SR-72-c.jpg, SR-72-d.jpg, SR-72-e.jpg, SR-72-f.jpg]
     history:
       - { date: "2026-12-13", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: floor repair in the owner's hallway scheduled for 12/30" }
 
   - id: SR-73
     title: "Laundry room door to garage sticks badly; needs adjustment"
@@ -1662,7 +1691,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Trim / doors
-    status: Open
+    status: Resolved
     description: >
       The door between the laundry room and the garage sticks badly. It has to be
       forced to open and close and does not swing or latch freely. This is the
@@ -1678,6 +1707,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-13", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed: door now closes without sticking" }
 
   - id: SR-74
     title: "Kitchen island center pendant: glass shade cracked"
@@ -1705,7 +1735,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Framing / subfloor
-    status: Open
+    status: Scheduled
     description: >
       On 12/22/26 a digital level on the owner's bath floor, between the vanities,
       read 0.5°. A gap is visible under one end of the level. At 0.5° the floor falls
@@ -1723,6 +1753,7 @@ items:
     photos: [SR-75-a.jpg, SR-75-b.jpg]
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: floor repair in the owner's bath scheduled for 12/30" }
 
   - id: SR-76
     title: "Great room floor out of level where water pooled during construction"
@@ -1730,7 +1761,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Framing / subfloor
-    status: Open
+    status: Resolved
     description: >
       On 12/22/26 a digital level read 0.5°, 0.5° and 0.7° at three spots in the great
       room, marked with blue painter's tape. A large amount of water pooled on this
@@ -1750,6 +1781,7 @@ items:
     photos: [SR-76-a.jpg, SR-76-b.jpg, SR-76-c.jpg]
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed: the floor inspection found the great room floor within tolerance" }
 
   - id: SR-77
     title: "Outer garage door: dented where the temporary-heat propane hose was run"
@@ -1757,7 +1789,7 @@ items:
     type: Damage
     contract: Schumacher
     trade: Garage door
-    status: Open
+    status: Acknowledged
     description: >
       The outer garage door has a dent where the propane hose for the temporary
       heaters was run into the garage.
@@ -1768,6 +1800,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-26", note: "Schumacher agreed to replace the lower panel of the garage door" }
 
   - id: SR-78
     title: "Dryer vent: no seal around the wall penetration"
@@ -1784,7 +1817,7 @@ items:
       Seal the gap around the dryer vent penetration with an appropriate sealant or
       trim collar so it is airtight, and confirm the vent is connected and supported.
     contract_ref: ""
-    photos: []
+    photos: [SR-78-a.jpg]
     history:
       - { date: "2026-12-22", note: "Added to report" }
 
@@ -1794,7 +1827,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Electrical (Troyer)
-    status: Open
+    status: Resolved
     description: >
       The mud room lights are controlled from two switches, but they are not wired as
       a proper three-way circuit. The wall switch acts as a master: when it is off,
@@ -1806,6 +1839,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed" }
 
   - id: SR-80
     title: "Kitchen: InSinkErator instant hot not installed; countertop hole not drilled"
@@ -1813,7 +1847,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Plumbing / Countertops
-    status: Open
+    status: Scheduled
     description: >
       The contract includes an InSinkErator instant hot (only) water dispenser at the
       kitchen sink with the Indulge Modern hot-only faucet (FH3300SN) in satin nickel,
@@ -1826,6 +1860,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: countertop hole for the InSinkErator scheduled for 12/29" }
 
   - id: SR-81
     title: "Fireplace: stonework not complete"
@@ -1833,7 +1868,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Masonry
-    status: Open
+    status: Resolved
     description: >
       The contract includes Amherst limestone on the fireplace from the floor to the
       one-story ceiling. The stonework has not been completed.
@@ -1844,14 +1879,15 @@ items:
     photos: []
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-26", note: "Closed: stone applied to the fireplace and hearth" }
 
   - id: SR-82
-    title: "Fireplace: doors and surround not installed; hearth not finished"
+    title: "Fireplace: glass doors not installed (stonework and hearth complete)"
     area: "Great Room & Fireplace"
     type: Incomplete
     contract: Schumacher
     trade: Fireplace / Masonry
-    status: Open
+    status: In progress
     description: >
       The fireplace casing and doors have not been installed, and the hearth in front
       of the fireplace has not been finished. The contract calls for a floor-level
@@ -1864,6 +1900,8 @@ items:
     photos: []
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-26", note: "Hearth stone applied; the glass fireplace doors still need to be installed" }
+      - { date: "2026-12-28", note: "Mason work and hearth complete; the fireplace doors are still missing" }
 
   - id: SR-83
     title: "Basement: radon seal not applied"
@@ -1871,7 +1909,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Radon / Concrete
-    status: Open
+    status: Resolved
     description: >
       The contract includes a passive sub-slab depressurization (radon) system with a
       sealed sump. The radon sealing in the basement has not been applied.
@@ -1884,6 +1922,7 @@ items:
     photos: []
     history:
       - { date: "2026-12-22", note: "Added to report" }
+      - { date: "2026-12-28", note: "Closed: radon seal applied at the perimeter and where the floor slabs meet" }
 
   - id: SR-84
     title: "Radon vent pipe exits the front roof instead of the rear"
@@ -1891,7 +1930,7 @@ items:
     type: Not as contracted
     contract: Schumacher
     trade: Plumbing / roofing
-    status: Acknowledged
+    status: Scheduled
     description: >
       During design, we were clear that nothing should break the front roofline, which
       is the home's main architectural feature and includes the standing seam metal
@@ -1908,6 +1947,7 @@ items:
     history:
       - { date: "2026-11-27", note: "Raised in the ongoing concerns section of the report" }
       - { date: "2026-12-23", note: "Added to the item list; Schumacher agreed to move the vent to the rear roofline" }
+      - { date: "2026-12-28", note: "Steven Price: radon vent pipe move scheduled for 12/30" }
 
   - id: SR-85
     title: "Guest bath and junior suite bath floors out of level"
@@ -1915,7 +1955,7 @@ items:
     type: Defect
     contract: Schumacher
     trade: Framing / subfloor
-    status: Open
+    status: Scheduled
     description: >
       On 12/26/26 we found more out-of-level floor in the guest bath and the junior
       suite bath. The spots are marked with blue painter's tape. A digital level read
@@ -1936,3 +1976,110 @@ items:
     photos: [SR-85-a.jpg, SR-85-b.jpg]
     history:
       - { date: "2026-12-26", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: floor repair in the guest bath and junior suite bath scheduled for 12/30" }
+
+  - id: SR-86
+    title: "Owner's suite entry: laminate flooring chipped at the door casing"
+    area: "Owner's Suite"
+    type: Damage
+    contract: Schumacher
+    trade: Flooring
+    status: Scheduled
+    description: >
+      At the entry to the owner's suite, the laminate flooring is chipped and torn
+      at the base of the door casing, where the casing meets the quarter round. A
+      piece of the laminate's top layer is missing, exposing the core underneath.
+    correction: >
+      Replace the damaged laminate plank (or planks) so the floor is intact and
+      matches the surrounding flooring, then reinstall and finish the casing and
+      quarter round at this corner.
+    contract_ref: ""
+    photos: [SR-86-a.jpg]
+    history:
+      - { date: "2026-12-26", note: "Added to report" }
+      - { date: "2026-12-28", note: "Steven Price: the flooring team will repair the chipped laminate on 12/30" }
+
+  - id: SR-87
+    title: "Attic: outlet and switched light for the future radon fan not confirmed"
+    area: "Whole House"
+    type: Incomplete
+    contract: Schumacher
+    trade: Electrical (Troyer)
+    status: Open
+    description: >
+      The contract's radon rough-in includes an electrical outlet and a light in the
+      attic for a future radon fan. We have not been able to confirm that either was
+      installed. The attic access shown on the plans in the owner's closet was not
+      built (SR-61), and the radon sealing in the basement is still open (SR-83).
+    correction: >
+      Confirm that the attic outlet and switched light for the future radon fan are
+      installed and working near the radon vent pipe, as the contract's radon rough-in
+      requires. If they are missing, install them before the final electrical
+      inspection.
+    contract_ref: "Contract p. 23 (Passive sub-slab depressurization system, radon rough-in, $2,900); foundation plan DWG 6 radon notes"
+    photos: []
+    history:
+      - { date: "2026-12-26", note: "Added to report" }
+
+  - id: SR-88
+    title: "Front entry door: dent filled with compound but not repainted; second ding at the top edge"
+    area: "Exterior: Front & Porches"
+    type: Workmanship
+    contract: Schumacher
+    trade: Painting / doors
+    status: Open
+    description: >
+      A dent along the edge of the front entry door has been filled with compound,
+      but the patch was left unsanded and unpainted, and the tan filler is visible on
+      the black door and the white jamb edge. A second ding near the top edge of the
+      door has not been repaired. This is separate from the finish problem in SR-02,
+      which we will handle under the warranty.
+    correction: >
+      Sand the filled dent smooth and flush, repair the second ding near the top edge,
+      and repaint both areas so they match the rest of the door, with no filler left
+      on the door face or jamb.
+    contract_ref: "p. 8: \"Front door and transom color: Black to match shutters\""
+    photos: [SR-88-a.jpg, SR-88-b.jpg]
+    history:
+      - { date: "2026-12-26", note: "Added to report" }
+
+  - id: SR-89
+    title: "Kitchen island: gap between quarter round and flooring left of the sink"
+    area: "Kitchen"
+    type: Workmanship
+    contract: Schumacher
+    trade: Finish carpentry
+    status: Open
+    description: >
+      On the sink side of the kitchen island, to the left of the sink, there is a
+      visible gap between the bottom of the quarter round and the flooring.
+    correction: >
+      Reset or replace the quarter round so it sits tight to the flooring along the
+      island base with no visible gap, then fill nail holes and stain the ends to
+      match the trim.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-28", note: "Added to report" }
+
+  - id: SR-90
+    title: "Kitchen island: granite overhang uneven (less on the refrigerator side than the morning room side)"
+    area: "Kitchen"
+    type: Workmanship
+    contract: Schumacher
+    trade: Countertops
+    status: Acknowledged
+    description: >
+      The granite top on the kitchen island is not centered on the cabinets: the
+      overhang on the end closest to the refrigerator is smaller than the overhang on
+      the end closest to the morning room. Steven Price has said he
+      will ask the granite team, who are already scheduled for the range-side
+      countertop repair (SR-69), whether they can even up the island at the same
+      visit.
+    correction: >
+      Reposition the island granite so the overhang is equal on both ends, and repair
+      any caulk or cabinet finish disturbed by the work.
+    contract_ref: ""
+    photos: []
+    history:
+      - { date: "2026-12-28", note: "Added to report; Steven Price will see whether the granite team can even up the island during the 12/29 visit" }
