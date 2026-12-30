@@ -1848,20 +1848,20 @@ items:
       - { date: "2026-12-28", note: "Closed" }
 
   - id: SR-80
-    title: "Kitchen: InSinkErator instant hot not installed; countertop hole not drilled"
+    title: "Kitchen: InSinkErator instant hot not installed (countertop hole drilled)"
     area: "Kitchen"
     type: Incomplete
     contract: Schumacher
-    trade: Plumbing / Countertops
+    trade: Plumbing
     status: In progress
     description: >
       The contract includes an InSinkErator instant hot (only) water dispenser at the
       kitchen sink with the Indulge Modern hot-only faucet (FH3300SN) in satin nickel,
-      with an additional countertop hole included. The unit has not been installed and
-      the hole in the countertop has not been drilled.
+      with an additional countertop hole included. The countertop hole was drilled on
+      December 29, but the unit and faucet have not been installed.
     correction: >
-      Drill the countertop hole, then install and connect the instant hot unit and
-      faucet as specified, and confirm it heats and dispenses properly with no leaks.
+      Install and connect the instant hot unit and faucet as specified, and confirm it
+      heats and dispenses properly with no leaks.
     contract_ref: "Contract p. 14 (InSinkErator Instant Hot at kitchen sink, $1,003)"
     photos: []
     history:
