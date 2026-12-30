@@ -18,7 +18,7 @@ report:
   title: "Smokey Road Build: Outstanding Items & Correction Report"
   homeowners: "Deanna and Brent Segner"
   builder: "Schumacher Homes"
-  last_updated: "2026-12-28"
+  last_updated: "2026-12-29"
   # GitHub repo as owner/name. Used for the "Comment on this item" links.
   repo: "brent-segner/Smokey-Road-Issue-Tracking"
   intro: >
@@ -690,24 +690,28 @@ items:
       - { date: "2026-11-26", note: "Homeowners still request that Troyer complete this item, since it was paid for and the wrong box was installed; location to be coordinated with SR-42" }
       - { date: "2026-12-16", note: "Resolved" }
   - id: SR-27
-    title: "Rear porch recessed lights: not aligned"
+    title: "Rear porch ceiling: old light cut-outs exposed after realigning the recessed lights"
     area: "Exterior: Rear & Sides"
     type: Workmanship
     contract: Schumacher
-    trade: Electrical (Troyer)
-    status: Open
+    trade: Exterior trim / carpentry
+    status: In progress
     description: >
-      The four recessed lights on the rear porch are visibly out of line.
+      The four recessed lights on the rear porch were visibly out of line. As of
+      December 29 the lights have been realigned, but moving them left the original
+      cut-outs exposed: the porch ceiling boards beside the lights now have open,
+      oversized holes next to each light trim (photos below).
     correction: >
-      Have Troyer realign the four recessed lights so they sit in a straight, evenly
-      spaced line. Once the lights are aligned, replace the fascia disturbed by the
-      work so it matches the surrounding finish.
+      Replace the damaged porch ceiling boards around the realigned lights so no old
+      cut-outs show, with the new boards matching the surrounding ceiling profile and
+      paint, and the light trims sitting tight to the ceiling.
     contract_ref: "p. 4: Recessed light with white trim ×4 ($708)"
-    photos: [SR-27-a.jpg, SR-27-b.jpg]
+    photos: [SR-27-c.jpg, SR-27-d.jpg, SR-27-a.jpg, SR-27-b.jpg]
     history:
       - { date: "2026-11-19", note: "Added to report" }
       - { date: "2026-12-16", note: "Deferred: we acknowledge that Schumacher likely cannot correct the alignment because the beam angles and the ceiling do not line up" }
       - { date: "2026-12-19", note: "Reopened: Troyer to realign the lights, then the fascia to be replaced" }
+      - { date: "2026-12-29", note: "Lights realigned; the porch ceiling boards with the old cut-outs still need to be replaced; photos added" }
 
   - id: SR-28
     title: "Kitchen island: outlet not installed"
@@ -1485,10 +1489,11 @@ items:
       frame if needed) so the deadbolt throws fully and locks smoothly, and the
       door seals against the weatherstripping when closed.
     contract_ref: ""
-    photos: []
+    photos: [SR-64-a.jpg, SR-64-b.jpg]
     notes: "Related to SR-02 (front door finish)."
     history:
       - { date: "2026-12-10", note: "Added to report" }
+      - { date: "2026-12-29", note: "Confirmed the weatherstripping is still missing; daylight shows between the door and the jamb when the door is closed; photos added" }
 
   - id: SR-65
     title: "Bedroom 3 closet outlet: installed crooked; bottom receptacle will not accept a plug"
@@ -1582,7 +1587,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Countertops
-    status: Scheduled
+    status: Resolved
     description: >
       The granite counters on the two sides of the range opening do not match.
       Measured the same way on each side, one counter is about 24-7/8" deep and the
@@ -1602,6 +1607,7 @@ items:
     history:
       - { date: "2026-12-13", note: "Added to report" }
       - { date: "2026-12-28", note: "Steven Price: granite repair scheduled for 12/29" }
+      - { date: "2026-12-29", note: "Closed: the granite team adjusted the countertops on both sides of the range" }
 
   - id: SR-70
     title: "GFI outlets shown on the electrical plans not installed: kitchen, laundry, morning room, owner's bath, basement (10 missing, 1 not verified)"
@@ -1789,7 +1795,7 @@ items:
     type: Damage
     contract: Schumacher
     trade: Garage door
-    status: Acknowledged
+    status: Resolved
     description: >
       The outer garage door has a dent where the propane hose for the temporary
       heaters was run into the garage.
@@ -1801,6 +1807,7 @@ items:
     history:
       - { date: "2026-12-22", note: "Added to report" }
       - { date: "2026-12-26", note: "Schumacher agreed to replace the lower panel of the garage door" }
+      - { date: "2026-12-28", note: "Closed: dented garage door panel replaced" }
 
   - id: SR-78
     title: "Dryer vent: no seal around the wall penetration"
@@ -1847,7 +1854,7 @@ items:
     type: Incomplete
     contract: Schumacher
     trade: Plumbing / Countertops
-    status: Scheduled
+    status: In progress
     description: >
       The contract includes an InSinkErator instant hot (only) water dispenser at the
       kitchen sink with the Indulge Modern hot-only faucet (FH3300SN) in satin nickel,
@@ -1861,6 +1868,7 @@ items:
     history:
       - { date: "2026-12-22", note: "Added to report" }
       - { date: "2026-12-28", note: "Steven Price: countertop hole for the InSinkErator scheduled for 12/29" }
+      - { date: "2026-12-29", note: "Countertop hole drilled; the plumbers still need to install and hook up the InSinkErator" }
 
   - id: SR-81
     title: "Fireplace: stonework not complete"
@@ -2068,7 +2076,7 @@ items:
     type: Workmanship
     contract: Schumacher
     trade: Countertops
-    status: Acknowledged
+    status: Resolved
     description: >
       The granite top on the kitchen island is not centered on the cabinets: the
       overhang on the end closest to the refrigerator is smaller than the overhang on
@@ -2083,3 +2091,4 @@ items:
     photos: []
     history:
       - { date: "2026-12-28", note: "Added to report; Steven Price will see whether the granite team can even up the island during the 12/29 visit" }
+      - { date: "2026-12-29", note: "Closed: the granite team evened up the island overhang" }
