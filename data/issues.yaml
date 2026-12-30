@@ -1795,7 +1795,7 @@ items:
     type: Damage
     contract: Schumacher
     trade: Garage door
-    status: Resolved
+    status: Acknowledged
     description: >
       The outer garage door has a dent where the propane hose for the temporary
       heaters was run into the garage.
@@ -1807,7 +1807,6 @@ items:
     history:
       - { date: "2026-12-22", note: "Added to report" }
       - { date: "2026-12-26", note: "Schumacher agreed to replace the lower panel of the garage door" }
-      - { date: "2026-12-28", note: "Closed: dented garage door panel replaced" }
 
   - id: SR-78
     title: "Dryer vent: no seal around the wall penetration"
